@@ -52,7 +52,7 @@ def street_key(text, district, old_wards):
     """Street typed by the user -> (key as in Phase 3, message).  A numbered street exists in many wards, so its key holds the old ward."""
     name = split_street(text)[0]
     if name is None:
-        return None, f"“{text}” is not a street name. The estimate uses only the district and the ward."
+        return None, f"“{text}” is not a street name. The estimate uses only the ward and its former district."
     if re.fullmatch(r"số \d+[a-z]?", name):
         if len(old_wards) != 1:
             return None, "A numbered street needs its old ward. Please choose the street from the list."

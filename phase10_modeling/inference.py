@@ -7,15 +7,19 @@ The bundle holds what was learned from Development: three models (28, 32 and 36 
 the area-price encoder, the category lists and the median price.  Geocoding also needs the map of Phase 7.
 """
 import os
+import sys
 
 import numpy as np
 import pandas as pd
 
-import models as M
-import area_prices  # noqa: E402  (phase7 is importable through models)
-from models import P
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "phase9_feature_selection"))
+from final_features import FINAL_FEATURE_SETS  # noqa: E402  (also makes phase7 and phase8 importable)
+import area_prices  # noqa: E402
+import prepare as P  # noqa: E402
 
-BUNDLE = os.path.join(M.OUT, "final_model", "model.pkl")
+BUNDLE = os.path.join(HERE, "out", "final_model", "model.pkl")
+FEATURES = {len(columns): columns for columns in FINAL_FEATURE_SETS.values()}             # 28, 32 and 36 features
 
 
 def load(path=BUNDLE):
@@ -31,7 +35,7 @@ def add_price_free_features(listings):
 def model_input(bundle, data, n=36):
     """Area prices and categories come from the training data only; an unknown category becomes missing."""
     prices = area_prices.transform(bundle["area_prices"], data[list(area_prices.AREAS.values())])
-    X = data[[c for c in M.FEATURES[n] if c not in prices]].join(prices)[M.FEATURES[n]]
+    X = data[[c for c in FEATURES[n] if c not in prices]].join(prices)[FEATURES[n]]
     for c in X:
         X[c] = X[c].astype(pd.CategoricalDtype(bundle["categories"][c])) if c in P.CATEGORICAL else X[c].astype("Float64").to_numpy(dtype=float, na_value=np.nan)
     return X

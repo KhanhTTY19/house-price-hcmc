@@ -46,6 +46,7 @@ Run the programs from this folder, in this order. Each one reads the saved outpu
 | | `importance.py`, `errors.py` | feature importance and error analysis of the final model |
 | | `final_model.py first\|final rehearse\|train\|test`, `holdout.py` | training on all Development listings and Holdout Test |
 | | `inference.py` | use of the saved model on new listings |
+| Demo | `demo/app.py` | Streamlit form for one listing (see below) |
 
 The three feature sets are nested: **Baseline** (28), **+ area-level price features** (32), **+ geographic features** (36). Area-level prices are target encodings with empirical Bayes smoothing; they are learned from the training part of each fold only, out-of-fold for the training listings. All folds are divided by estimated house group.
 
@@ -57,6 +58,17 @@ python3.10 -m venv .venv
 ```
 
 The notebook runs from its own folder: `cd phase5_eda && jupyter nbconvert --to notebook --execute --inplace eda.ipynb`. Phase 7 needs the map extract [vietnam-250101.osm.pbf](https://download.geofabrik.de/asia/vietnam-250101.osm.pbf) in `phase7_feature_engineering/out/`. The searches and the importance train many models; we ran them on a server with 40 cores. All other programs run on a laptop.
+
+## Demo
+
+```
+.venv/bin/pip install -r demo/requirements.txt
+.venv/bin/streamlit run demo/app.py
+```
+
+The user gives the address, the house type, the land area and, if known, some other facts, and pastes the title and the description of the listing. The program reads the remaining attributes from the text with the rules of Phase 1, calculates the area-level and street features and shows the estimated asking price. Only the old district, the house type and the land area are required; what is not stated stays missing. The coordinates of the website are not asked, so these two features are always missing in the demo. For 1,000 Development listings this changed the estimate by +1.7 % in the median (middle half: −1.1 % to +4.5 %).
+
+The demo needs two files that are not in this repository: `phase10_modeling/out/final_model/model.pkl` and `phase7_feature_engineering/out/osm_map.pkl`. It does not need the other libraries of `requirements.txt` (XGBoost, CatBoost, ...).
 
 ## What is not in this repository
 

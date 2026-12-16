@@ -55,11 +55,10 @@ ref, prices = streets.ref, bundle["area_prices"]
 st.title("House Price Estimator")
 left, right = st.columns([1, 1.1], gap="large")
 st.divider()
-st.caption("Group 3, IT4142E. LightGBM with 36 features, trained on listings of Nhà Tốt and Alonhadat in Ho Chi Minh City from October to December 2026.")
 
 with left:
     st.button("Fill in an example", on_click=example)
-    ward = st.selectbox("Ward (since July 2025) *", sorted(set().union(*ref.district_new.values()), key=ref.new_name.get), index=None, format_func=ref.new_name.get,
+    ward = st.selectbox("New Ward *", sorted(set().union(*ref.district_new.values()), key=ref.new_name.get), index=None, format_func=ref.new_name.get,
                         placeholder="Choose a ward", key="ward")
     # the model uses the district before July 2025; the official conversion table gives it, and only a ward made from several districts needs a question
     districts = sorted(ref.districts[d] for d, codes in ref.district_new.items() if ward in codes)
@@ -105,7 +104,6 @@ with right:
     a, b = st.columns(2)
     a.metric("Estimated asking price", f"{price / 1e9:,.2f} billion VND")
     b.metric("Per m² of land", f"{price / h['land_area_m2'] / 1e6:,.0f} million VND")
-    st.caption("Estimated asking price, not transaction price.")
     if message:
         st.warning(message)
     elif not key:

@@ -1,0 +1,5 @@
+column,method,values,largest_gap_pp,value_with_largest_gap,mean_gap_pp,total_variation_pct,not_in_development,not_in_test
+district_old_ref,random group,37,0.5,Huyện Nhà Bè,0.13,2.36,none,none
+house_type_std,random group,3,1.07,Nhà mặt tiền,0.71,1.07,none,none
+district_old_ref,source-stratified group,37,0.78,Quận 12,0.15,2.74,none,Huyện Bắc Tân Uyên (3 in all)
+house_type_std,source-stratified group,3,0.63,Nhà hẻm,0.42,0.64,none,none

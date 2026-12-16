@@ -1,0 +1,7 @@
+value,method,all,development,test,all_pct,development_pct,test_pct,test_minus_all_pp,share_in_test_pct
+Nhà hẻm,random group,12840,10329,2511,66.62,66.88,65.58,-1.04,19.56
+Nhà mặt tiền,random group,5260,4174,1086,27.29,27.03,28.36,1.07,20.65
+Biệt thự/Nhà liền kề,random group,1173,941,232,6.09,6.09,6.06,-0.03,19.78
+Nhà hẻm,source-stratified group,12840,10250,2590,66.62,66.46,67.26,0.63,20.17
+Nhà mặt tiền,source-stratified group,5260,4217,1043,27.29,27.34,27.08,-0.21,19.83
+Biệt thự/Nhà liền kề,source-stratified group,1173,955,218,6.09,6.19,5.66,-0.43,18.58

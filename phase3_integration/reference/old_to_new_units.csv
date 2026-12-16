@@ -1,0 +1,493 @@
+clause,share,ward_old_code,ward_new_code,ward_old_ref,district_old_ref,province_old_ref,ward_new_ref
+87,part,25741,25747,Phường Hiệp Thành,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Thủ Dầu Một
+88,rest,25741,25750,Phường Hiệp Thành,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Phú Lợi
+88,whole,25744,25750,Phường Phú Lợi,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Phú Lợi
+87,whole,25747,25747,Phường Phú Cường,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Thủ Dầu Một
+88,whole,25750,25750,Phường Phú Hòa,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Phú Lợi
+87,whole,25753,25747,Phường Phú Thọ,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Thủ Dầu Một
+87,whole,25756,25747,Phường Chánh Nghĩa,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Thủ Dầu Một
+89,whole,25759,25771,Phường Định Hoà,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Chánh Hiệp
+90,whole,25760,25760,Phường Hoà Phú,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Bình Dương
+90,whole,25762,25760,Phường Phú Mỹ,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Bình Dương
+90,whole,25763,25760,Phường Phú Tân,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Bình Dương
+92,whole,25765,25768,Phường Tân An,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Phú An
+92,rest,25768,25768,Phường Hiệp An,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Phú An
+89,part,25768,25771,Phường Hiệp An,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Chánh Hiệp
+89,whole,25771,25771,Phường Tương Bình Hiệp,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Chánh Hiệp
+87,part,25774,25747,Phường Chánh Mỹ,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Thủ Dầu Một
+89,rest,25774,25771,Phường Chánh Mỹ,Thành phố Thủ Dầu Một,Tỉnh Bình Dương,Phường Chánh Hiệp
+146,whole,25777,25777,Thị trấn Dầu Tiếng,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Dầu Tiếng
+147,whole,25780,25780,Xã Minh Hoà,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Minh Thạnh
+147,rest,25783,25780,Xã Minh Thạnh,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Minh Thạnh
+144,part,25783,25792,Xã Minh Thạnh,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Long Hòa
+147,rest,25786,25780,Xã Minh Tân,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Minh Thạnh
+144,part,25786,25792,Xã Minh Tân,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Long Hòa
+146,whole,25789,25777,Xã Định An,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Dầu Tiếng
+144,whole,25792,25792,Xã Long Hoà,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Long Hòa
+146,whole,25795,25777,Xã Định Thành,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Dầu Tiếng
+146,rest,25798,25777,Xã Định Hiệp,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Dầu Tiếng
+145,part,25798,25807,Xã Định Hiệp,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Thanh An
+145,rest,25801,25807,Xã An Lập,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Thanh An
+93,part,25801,25843,Xã An Lập,Huyện Dầu Tiếng,Tỉnh Bình Dương,Phường Tây Nam
+144,whole,25804,25792,Xã Long Tân,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Long Hòa
+145,whole,25807,25807,Xã Thanh An,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Thanh An
+145,rest,25810,25807,Xã Thanh Tuyền,Huyện Dầu Tiếng,Tỉnh Bình Dương,Xã Thanh An
+93,part,25810,25843,Xã Thanh Tuyền,Huyện Dầu Tiếng,Tỉnh Bình Dương,Phường Tây Nam
+95,rest,25813,25813,Phường Mỹ Phước,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Bến Cát
+94,part,25813,25840,Phường Mỹ Phước,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Long Nguyên
+142,whole,25816,25819,Xã Trừ Văn Thố,Huyện Bàu Bàng,Tỉnh Bình Dương,Xã Trừ Văn Thố
+142,whole,25819,25819,Xã Cây Trường II,Huyện Bàu Bàng,Tỉnh Bình Dương,Xã Trừ Văn Thố
+142,part,25822,25819,Thị trấn Lai Uyên,Huyện Bàu Bàng,Tỉnh Bình Dương,Xã Trừ Văn Thố
+143,rest,25822,25822,Thị trấn Lai Uyên,Huyện Bàu Bàng,Tỉnh Bình Dương,Xã Bàu Bàng
+95,whole,25825,25813,Xã Tân Hưng,Huyện Bàu Bàng,Tỉnh Bình Dương,Phường Bến Cát
+94,whole,25828,25840,Xã Long Nguyên,Huyện Bàu Bàng,Tỉnh Bình Dương,Phường Long Nguyên
+96,whole,25831,25837,Xã Hưng Hòa,Huyện Bàu Bàng,Tỉnh Bình Dương,Phường Chánh Phú Hòa
+95,whole,25834,25813,Xã Lai Hưng,Huyện Bàu Bàng,Tỉnh Bình Dương,Phường Bến Cát
+96,whole,25837,25837,Phường Chánh Phú Hòa,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Chánh Phú Hòa
+94,whole,25840,25840,Phường An Điền,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Long Nguyên
+93,whole,25843,25843,Phường An Tây,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Tây Nam
+164,unchanged,25846,25846,Phường Thới Hòa,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Thới Hòa
+91,whole,25849,25849,Phường Hòa Lợi,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Hòa Lợi
+91,whole,25852,25849,Phường Tân Định,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Hòa Lợi
+92,whole,25855,25768,Xã Phú An,Thành phố Bến Cát,Tỉnh Bình Dương,Phường Phú An
+138,whole,25858,25858,Thị trấn Phước Vĩnh,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phú Giáo
+141,whole,25861,25867,Xã An Linh,Huyện Phú Giáo,Tỉnh Bình Dương,Xã An Long
+140,whole,25864,25864,Xã Phước Sang,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phước Thành
+140,whole,25865,25864,Xã An Thái,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phước Thành
+141,whole,25867,25867,Xã An Long,Huyện Phú Giáo,Tỉnh Bình Dương,Xã An Long
+138,whole,25870,25858,Xã An Bình,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phú Giáo
+140,whole,25873,25864,Xã Tân Hiệp,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phước Thành
+138,part,25876,25858,Xã Tam Lập,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phú Giáo
+139,rest,25876,25882,Xã Tam Lập,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phước Hòa
+141,whole,25879,25867,Xã Tân Long,Huyện Phú Giáo,Tỉnh Bình Dương,Xã An Long
+139,whole,25882,25882,Xã Vĩnh Hoà,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phước Hòa
+139,whole,25885,25882,Xã Phước Hoà,Huyện Phú Giáo,Tỉnh Bình Dương,Xã Phước Hòa
+99,whole,25888,25888,Phường Uyên Hưng,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Uyên
+101,whole,25891,25891,Phường Tân Phước Khánh,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Khánh
+137,whole,25894,25906,Xã Tân Định,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Bắc Tân Uyên
+98,whole,25897,25915,Xã Bình Mỹ,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Phường Bình Cơ
+97,whole,25900,25912,Thị trấn Tân Bình,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Phường Vĩnh Tân
+99,whole,25903,25888,Xã Tân Lập,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Phường Tân Uyên
+137,whole,25906,25906,Thị trấn Tân Thành,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Bắc Tân Uyên
+137,whole,25907,25906,Xã Đất Cuốc,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Bắc Tân Uyên
+136,whole,25908,25909,Xã Hiếu Liêm,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Thường Tân
+136,whole,25909,25909,Xã Lạc An,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Thường Tân
+97,whole,25912,25912,Phường Vĩnh Tân,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Vĩnh Tân
+98,whole,25915,25915,Phường Hội Nghĩa,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Bình Cơ
+99,part,25918,25888,Xã Tân Mỹ,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Phường Tân Uyên
+136,rest,25918,25909,Xã Tân Mỹ,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Thường Tân
+100,whole,25920,25920,Phường Tân Hiệp,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Hiệp
+100,whole,25921,25920,Phường Khánh Bình,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Hiệp
+90,whole,25924,25760,Phường Phú Chánh,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Bình Dương
+136,whole,25927,25909,Xã Thường Tân,Huyện Bắc Tân Uyên,Tỉnh Bình Dương,Xã Thường Tân
+99,whole,25930,25888,Xã Bạch Đằng,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Uyên
+101,whole,25933,25891,Phường Tân Vĩnh Hiệp,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Khánh
+101,whole,25936,25891,Phường Thạnh Phước,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Khánh
+101,whole,25937,25891,Xã Thạnh Hội,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Khánh
+101,rest,25939,25891,Phường Thái Hòa,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Khánh
+81,part,25939,25945,Phường Thái Hòa,Thành phố Tân Uyên,Tỉnh Bình Dương,Phường Tân Đông Hiệp
+80,whole,25942,25942,Phường Dĩ An,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Dĩ An
+81,whole,25945,25945,Phường Tân Bình,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Tân Đông Hiệp
+80,part,25948,25942,Phường Tân Đông Hiệp,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Dĩ An
+81,rest,25948,25945,Phường Tân Đông Hiệp,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Tân Đông Hiệp
+79,whole,25951,25951,Phường Bình An,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Đông Hòa
+79,whole,25954,25951,Phường Bình Thắng,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Đông Hòa
+79,whole,25957,25951,Phường Đông Hòa,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Đông Hòa
+80,whole,25960,25942,Phường An Bình,Thành phố Dĩ An,Tỉnh Bình Dương,Phường Dĩ An
+85,whole,25963,25978,Phường An Thạnh,Thành phố Thuận An,Tỉnh Bình Dương,Phường Thuận An
+84,whole,25966,25966,Phường Lái Thiêu,Thành phố Thuận An,Tỉnh Bình Dương,Phường Lái Thiêu
+86,rest,25969,25969,Phường Bình Chuẩn,Thành phố Thuận An,Tỉnh Bình Dương,Phường Thuận Giao
+82,part,25969,25975,Phường Bình Chuẩn,Thành phố Thuận An,Tỉnh Bình Dương,Phường An Phú
+86,whole,25972,25969,Phường Thuận Giao,Thành phố Thuận An,Tỉnh Bình Dương,Phường Thuận Giao
+82,whole,25975,25975,Phường An Phú,Thành phố Thuận An,Tỉnh Bình Dương,Phường An Phú
+85,whole,25978,25978,Phường Hưng Định,Thành phố Thuận An,Tỉnh Bình Dương,Phường Thuận An
+85,whole,25981,25978,Xã An Sơn,Thành phố Thuận An,Tỉnh Bình Dương,Phường Thuận An
+84,whole,25984,25966,Phường Bình Nhâm,Thành phố Thuận An,Tỉnh Bình Dương,Phường Lái Thiêu
+83,whole,25987,25987,Phường Bình Hòa,Thành phố Thuận An,Tỉnh Bình Dương,Phường Bình Hòa
+84,rest,25990,25966,Phường Vĩnh Phú,Thành phố Thuận An,Tỉnh Bình Dương,Phường Lái Thiêu
+83,part,25990,25987,Phường Vĩnh Phú,Thành phố Thuận An,Tỉnh Bình Dương,Phường Bình Hòa
+102,whole,26506,26506,Phường 1,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+102,whole,26508,26506,Phường Thắng Tam,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+102,whole,26509,26506,Phường 2,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+102,whole,26512,26506,Phường 3,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+102,whole,26515,26506,Phường 4,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+102,whole,26518,26506,Phường 5,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+102,whole,26521,26506,Phường Thắng Nhì,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Vũng Tàu
+103,whole,26524,26526,Phường 7,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Thắng
+103,whole,26526,26526,Phường Nguyễn An Ninh,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Thắng
+103,whole,26527,26526,Phường 8,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Thắng
+103,whole,26530,26526,Phường 9,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Thắng
+104,whole,26533,26536,Phường Thắng Nhất,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Rạch Dừa
+104,whole,26535,26536,Phường Rạch Dừa,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Rạch Dừa
+104,whole,26536,26536,Phường 10,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Rạch Dừa
+105,whole,26539,26542,Phường 11,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Phước Thắng
+105,whole,26542,26542,Phường 12,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Phường Phước Thắng
+164,unchanged,26545,26545,Xã Long Sơn,Thành phố Vũng Tàu,Tỉnh Bà Rịa - Vũng Tàu,Xã Long Sơn
+107,whole,26548,26560,Phường Phước Hưng,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Bà Rịa
+107,whole,26554,26560,Phường Phước Nguyên,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Bà Rịa
+107,whole,26557,26560,Phường Long Toàn,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Bà Rịa
+108,whole,26558,26572,Phường Long Tâm,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Long
+107,whole,26560,26560,Phường Phước Trung,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Bà Rịa
+106,whole,26563,26566,Phường Long Hương,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Long Hương
+106,whole,26566,26566,Phường Kim Dinh,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Long Hương
+106,whole,26567,26566,Xã Tân Hưng,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Long Hương
+108,whole,26569,26572,Xã Long Phước,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Long
+108,whole,26572,26572,Xã Hoà Long,Thành phố Bà Rịa,Tỉnh Bà Rịa - Vũng Tàu,Phường Tam Long
+155,whole,26574,26608,Xã Bàu Chinh,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Kim Long
+154,whole,26575,26575,Thị trấn Ngãi Giao,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Ngãi Giao
+154,whole,26578,26575,Xã Bình Ba,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Ngãi Giao
+154,whole,26581,26575,Xã Suối Nghệ,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Ngãi Giao
+158,whole,26584,26584,Xã Xuân Sơn,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Xuân Sơn
+158,whole,26587,26584,Xã Sơn Bình,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Xuân Sơn
+157,whole,26590,26590,Xã Bình Giã,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Bình Giã
+157,whole,26593,26590,Xã Bình Trung,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Bình Giã
+156,whole,26596,26596,Xã Xà Bang,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Châu Đức
+156,whole,26599,26596,Xã Cù Bị,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Châu Đức
+155,whole,26602,26608,Xã Láng Lớn,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Kim Long
+157,whole,26605,26590,Xã Quảng Thành,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Bình Giã
+155,whole,26608,26608,Thị trấn Kim Long,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Kim Long
+158,whole,26611,26584,Xã Suối Rao,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Xuân Sơn
+153,whole,26614,26617,Xã Đá Bạc,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Nghĩa Thành
+153,whole,26617,26617,Xã Nghĩa Thành,Huyện Châu Đức,Tỉnh Bà Rịa - Vũng Tàu,Xã Nghĩa Thành
+159,whole,26620,26620,Thị trấn Phước Bửu,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hồ Tràm
+159,whole,26623,26620,Xã Phước Thuận,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hồ Tràm
+159,whole,26626,26620,Xã Phước Tân,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hồ Tràm
+160,whole,26629,26632,Xã Xuyên Mộc,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Xuyên Mộc
+160,whole,26632,26632,Xã Bông Trang,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Xuyên Mộc
+162,whole,26635,26638,Xã Tân Lâm,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Bàu Lâm
+162,whole,26638,26638,Xã Bàu Lâm,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Bàu Lâm
+161,whole,26641,26641,Xã Hòa Bình,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hòa Hội
+161,whole,26644,26641,Xã Hòa Hưng,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hòa Hội
+164,unchanged,26647,26647,Xã Hòa Hiệp,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hòa Hiệp
+161,whole,26650,26641,Xã Hòa Hội,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Hòa Hội
+160,whole,26653,26632,Xã Bưng Riềng,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Xuyên Mộc
+164,unchanged,26656,26656,Xã Bình Châu,Huyện Xuyên Mộc,Tỉnh Bà Rịa - Vũng Tàu,Xã Bình Châu
+150,whole,26659,26659,Thị trấn Long Điền,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Long Điền
+149,whole,26662,26662,Thị trấn Long Hải,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Long Hải
+150,whole,26668,26659,Xã Tam An,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Long Điền
+149,whole,26674,26662,Xã Phước Tỉnh,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Long Hải
+149,whole,26677,26662,Xã Phước Hưng,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Long Hải
+152,whole,26680,26680,Thị trấn Đất Đỏ,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Đất Đỏ
+152,whole,26683,26680,Xã Phước Long Thọ,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Đất Đỏ
+151,whole,26686,26686,Xã Phước Hội,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Phước Hải
+151,whole,26689,26686,Thị trấn Phước Hải,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Phước Hải
+152,whole,26695,26680,Xã Long Tân,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Đất Đỏ
+152,whole,26698,26680,Xã Láng Dài,Huyện Long Đất,Tỉnh Bà Rịa - Vũng Tàu,Xã Đất Đỏ
+111,whole,26704,26704,Phường Phú Mỹ,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Phú Mỹ
+109,whole,26707,26710,Phường Tân Hoà,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Tân Hải
+109,whole,26710,26710,Phường Tân Hải,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Tân Hải
+110,whole,26713,26713,Phường Phước Hoà,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Tân Phước
+110,whole,26716,26713,Phường Tân Phước,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Tân Phước
+111,whole,26719,26704,Phường Mỹ Xuân,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Phú Mỹ
+112,whole,26722,26725,Xã Sông Xoài,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Tân Thành
+112,whole,26725,26725,Phường Hắc Dịch,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Phường Tân Thành
+148,whole,26728,26728,Xã Châu Pha,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Xã Châu Pha
+148,whole,26731,26728,Xã Tóc Tiên,Thành phố Phú Mỹ,Tỉnh Bà Rịa - Vũng Tàu,Xã Châu Pha
+2,whole,26734,26737,Phường Tân Định,Quận 1,Thành phố Hồ Chí Minh,Phường Tân Định
+2,rest,26737,26737,Phường Đa Kao,Quận 1,Thành phố Hồ Chí Minh,Phường Tân Định
+1,part,26737,26740,Phường Đa Kao,Quận 1,Thành phố Hồ Chí Minh,Phường Sài Gòn
+1,whole,26740,26740,Phường Bến Nghé,Quận 1,Thành phố Hồ Chí Minh,Phường Sài Gòn
+3,whole,26743,26743,Phường Bến Thành,Quận 1,Thành phố Hồ Chí Minh,Phường Bến Thành
+1,part,26746,26740,Phường Nguyễn Thái Bình,Quận 1,Thành phố Hồ Chí Minh,Phường Sài Gòn
+3,rest,26746,26743,Phường Nguyễn Thái Bình,Quận 1,Thành phố Hồ Chí Minh,Phường Bến Thành
+3,whole,26749,26743,Phường Phạm Ngũ Lão,Quận 1,Thành phố Hồ Chí Minh,Phường Bến Thành
+3,part,26752,26743,Phường Cầu Ông Lãnh,Quận 1,Thành phố Hồ Chí Minh,Phường Bến Thành
+4,rest,26752,26758,Phường Cầu Ông Lãnh,Quận 1,Thành phố Hồ Chí Minh,Phường Cầu Ông Lãnh
+4,whole,26755,26758,Phường Cô Giang,Quận 1,Thành phố Hồ Chí Minh,Phường Cầu Ông Lãnh
+4,whole,26758,26758,Phường Nguyễn Cư Trinh,Quận 1,Thành phố Hồ Chí Minh,Phường Cầu Ông Lãnh
+4,whole,26761,26758,Phường Cầu Kho,Quận 1,Thành phố Hồ Chí Minh,Phường Cầu Ông Lãnh
+35,whole,26764,26773,Phường Thạnh Xuân,Quận 12,Thành phố Hồ Chí Minh,Phường Thới An
+36,whole,26767,26767,Phường Thạnh Lộc,Quận 12,Thành phố Hồ Chí Minh,Phường An Phú Đông
+34,whole,26770,26782,Phường Hiệp Thành,Quận 12,Thành phố Hồ Chí Minh,Phường Tân Thới Hiệp
+35,whole,26773,26773,Phường Thới An,Quận 12,Thành phố Hồ Chí Minh,Phường Thới An
+33,whole,26776,26785,Phường Tân Chánh Hiệp,Quận 12,Thành phố Hồ Chí Minh,Phường Trung Mỹ Tây
+36,whole,26779,26767,Phường An Phú Đông,Quận 12,Thành phố Hồ Chí Minh,Phường An Phú Đông
+34,whole,26782,26782,Phường Tân Thới Hiệp,Quận 12,Thành phố Hồ Chí Minh,Phường Tân Thới Hiệp
+33,whole,26785,26785,Phường Trung Mỹ Tây,Quận 12,Thành phố Hồ Chí Minh,Phường Trung Mỹ Tây
+32,whole,26787,26791,Phường Tân Hưng Thuận,Quận 12,Thành phố Hồ Chí Minh,Phường Đông Hưng Thuận
+32,whole,26788,26791,Phường Đông Hưng Thuận,Quận 12,Thành phố Hồ Chí Minh,Phường Đông Hưng Thuận
+32,whole,26791,26791,Phường Tân Thới Nhất,Quận 12,Thành phố Hồ Chí Minh,Phường Đông Hưng Thuận
+70,whole,26794,26800,Phường Linh Xuân,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Linh Xuân
+69,whole,26797,26803,Phường Bình Chiểu,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tam Bình
+70,whole,26800,26800,Phường Linh Trung,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Linh Xuân
+69,whole,26803,26803,Phường Tam Bình,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tam Bình
+69,whole,26806,26803,Phường Tam Phú,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tam Bình
+67,whole,26809,26809,Phường Hiệp Bình Phước,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Hiệp Bình
+67,whole,26812,26809,Phường Hiệp Bình Chánh,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Hiệp Bình
+68,whole,26815,26824,Phường Linh Chiểu,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Thủ Đức
+70,rest,26818,26800,Phường Linh Tây,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Linh Xuân
+68,part,26818,26824,Phường Linh Tây,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Thủ Đức
+67,part,26821,26809,Phường Linh Đông,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Hiệp Bình
+68,rest,26821,26824,Phường Linh Đông,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Thủ Đức
+68,whole,26824,26824,Phường Bình Thọ,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Thủ Đức
+68,whole,26827,26824,Phường Trường Thọ,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Thủ Đức
+72,whole,26830,26833,Phường Long Bình,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Long Bình
+72,rest,26833,26833,Phường Long Thạnh Mỹ,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Long Bình
+71,part,26833,26842,Phường Long Thạnh Mỹ,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tăng Nhơn Phú
+71,whole,26836,26842,Phường Tân Phú,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tăng Nhơn Phú
+71,whole,26839,26842,Phường Hiệp Phú,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tăng Nhơn Phú
+71,whole,26842,26842,Phường Tăng Nhơn Phú A,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tăng Nhơn Phú
+71,whole,26845,26842,Phường Tăng Nhơn Phú B,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Tăng Nhơn Phú
+77,whole,26848,26848,Phường Phước Long B,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Phước Long
+77,whole,26851,26848,Phường Phước Long A,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Phước Long
+73,whole,26854,26857,Phường Trường Thạnh,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Long Phước
+73,whole,26857,26857,Phường Long Phước,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Long Phước
+74,whole,26860,26860,Phường Long Trường,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Long Trường
+77,whole,26863,26848,Phường Phước Bình,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Phước Long
+74,whole,26866,26860,Phường Phú Hữu,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Long Trường
+50,whole,26872,26878,Phường 15,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường An Hội Đông
+49,whole,26875,26884,Phường 17,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường Gò Vấp
+48,whole,26876,26876,Phường 6,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường An Nhơn
+50,whole,26878,26878,Phường 16,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường An Hội Đông
+52,whole,26881,26882,Phường 12,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường An Hội Tây
+52,whole,26882,26882,Phường 14,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường An Hội Tây
+49,whole,26884,26884,Phường 10,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường Gò Vấp
+48,whole,26887,26876,Phường 5,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường An Nhơn
+47,whole,26890,26890,Phường 1,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường Hạnh Thông
+51,whole,26898,26898,Phường 8,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường Thông Tây Hội
+51,whole,26899,26898,Phường 11,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường Thông Tây Hội
+47,whole,26902,26890,Phường 3,Quận Gò Vấp,Thành phố Hồ Chí Minh,Phường Hạnh Thông
+44,whole,26905,26905,Phường 13,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Lợi Trung
+44,whole,26908,26905,Phường 11,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Lợi Trung
+46,whole,26911,26911,Phường 27,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Quới
+43,whole,26914,26929,Phường 26,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Thạnh
+43,whole,26917,26929,Phường 12,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Thạnh
+45,whole,26920,26956,Phường 25,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Thạnh Mỹ Tây
+44,whole,26923,26905,Phường 5,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Lợi Trung
+42,whole,26926,26944,Phường 7,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Gia Định
+43,whole,26929,26929,Phường 14,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Thạnh
+42,whole,26941,26944,Phường 2,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Gia Định
+42,whole,26944,26944,Phường 1,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Gia Định
+42,whole,26950,26944,Phường 17,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Gia Định
+45,whole,26953,26956,Phường 19,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Thạnh Mỹ Tây
+45,whole,26956,26956,Phường 22,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Thạnh Mỹ Tây
+46,whole,26962,26911,Phường 28,Quận Bình Thạnh,Thành phố Hồ Chí Minh,Phường Bình Quới
+56,whole,26965,26977,Phường 2,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn Hòa
+57,whole,26968,26968,Phường 4,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhất
+59,whole,26971,26983,Phường 12,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Bảy Hiền
+60,whole,26974,27004,Phường 13,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Bình
+56,whole,26977,26977,Phường 1,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn Hòa
+56,whole,26980,26977,Phường 3,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn Hòa
+59,whole,26983,26983,Phường 11,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Bảy Hiền
+57,whole,26986,26968,Phường 7,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhất
+57,whole,26989,26968,Phường 5,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhất
+59,whole,26992,26983,Phường 10,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Bảy Hiền
+58,whole,26995,26995,Phường 6,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Hòa
+58,whole,26998,26995,Phường 8,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Hòa
+58,whole,27001,26995,Phường 9,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Hòa
+60,whole,27004,27004,Phường 14,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Bình
+60,part,27007,27004,Phường 15,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Bình
+61,rest,27007,27007,Phường 15,Quận Tân Bình,Thành phố Hồ Chí Minh,Phường Tân Sơn
+63,whole,27010,27019,Phường Tân Sơn Nhì,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhì
+62,whole,27013,27013,Phường Tây Thạnh,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tây Thạnh
+62,part,27016,27013,Phường Sơn Kỳ,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tây Thạnh
+63,rest,27016,27019,Phường Sơn Kỳ,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhì
+41,part,27016,27439,Phường Sơn Kỳ,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Bình Hưng Hòa
+63,part,27019,27019,Phường Tân Quý,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhì
+64,rest,27019,27022,Phường Tân Quý,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Phú Thọ Hòa
+63,part,27022,27019,Phường Tân Thành,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Sơn Nhì
+64,part,27022,27022,Phường Tân Thành,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Phú Thọ Hòa
+65,rest,27022,27031,Phường Tân Thành,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Phú
+64,whole,27025,27022,Phường Phú Thọ Hòa,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Phú Thọ Hòa
+66,whole,27028,27028,Phường Phú Thạnh,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Phú Thạnh
+65,whole,27031,27031,Phường Phú Trung,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Phú
+65,whole,27034,27031,Phường Hòa Thạnh,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Phú
+66,whole,27037,27028,Phường Hiệp Tân,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Phú Thạnh
+66,rest,27040,27028,Phường Tân Thới Hòa,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Phú Thạnh
+65,part,27040,27031,Phường Tân Thới Hòa,Quận Tân Phú,Thành phố Hồ Chí Minh,Phường Tân Phú
+53,whole,27043,27043,Phường 4,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Đức Nhuận
+53,whole,27046,27043,Phường 5,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Đức Nhuận
+53,whole,27049,27043,Phường 9,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Đức Nhuận
+54,whole,27052,27058,Phường 7,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Cầu Kiệu
+54,whole,27058,27058,Phường 1,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Cầu Kiệu
+54,whole,27061,27058,Phường 2,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Cầu Kiệu
+55,whole,27064,27073,Phường 8,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Phú Nhuận
+55,whole,27070,27073,Phường 10,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Phú Nhuận
+55,whole,27073,27073,Phường 11,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Phú Nhuận
+54,part,27076,27058,Phường 15,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Cầu Kiệu
+55,rest,27076,27073,Phường 15,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Phú Nhuận
+55,whole,27085,27073,Phường 13,Quận Phú Nhuận,Thành phố Hồ Chí Minh,Phường Phú Nhuận
+78,whole,27088,27094,Phường Thảo Điền,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường An Khánh
+78,rest,27091,27094,Phường An Phú,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường An Khánh
+76,part,27091,27097,Phường An Phú,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Bình Trưng
+78,whole,27094,27094,Phường An Khánh,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường An Khánh
+76,whole,27097,27097,Phường Bình Trưng Đông,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Bình Trưng
+76,whole,27100,27097,Phường Bình Trưng Tây,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Bình Trưng
+75,whole,27109,27112,Phường Cát Lái,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Cát Lái
+75,whole,27112,27112,Phường Thạnh Mỹ Lợi,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường Cát Lái
+78,whole,27115,27094,Phường An Lợi Đông,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường An Khánh
+78,whole,27118,27094,Phường Thủ Thiêm,Thành phố Thủ Đức,Thành phố Hồ Chí Minh,Phường An Khánh
+7,whole,27127,27142,Phường 14,Quận 3,Thành phố Hồ Chí Minh,Phường Nhiêu Lộc
+7,whole,27130,27142,Phường 12,Quận 3,Thành phố Hồ Chí Minh,Phường Nhiêu Lộc
+7,whole,27133,27142,Phường 11,Quận 3,Thành phố Hồ Chí Minh,Phường Nhiêu Lộc
+6,whole,27139,27139,Phường Võ Thị Sáu,Quận 3,Thành phố Hồ Chí Minh,Phường Xuân Hòa
+7,whole,27142,27142,Phường 9,Quận 3,Thành phố Hồ Chí Minh,Phường Nhiêu Lộc
+6,rest,27148,27139,Phường 4,Quận 3,Thành phố Hồ Chí Minh,Phường Xuân Hòa
+5,part,27148,27154,Phường 4,Quận 3,Thành phố Hồ Chí Minh,Phường Bàn Cờ
+5,whole,27151,27154,Phường 5,Quận 3,Thành phố Hồ Chí Minh,Phường Bàn Cờ
+5,whole,27154,27154,Phường 3,Quận 3,Thành phố Hồ Chí Minh,Phường Bàn Cờ
+5,whole,27157,27154,Phường 2,Quận 3,Thành phố Hồ Chí Minh,Phường Bàn Cờ
+5,whole,27160,27154,Phường 1,Quận 3,Thành phố Hồ Chí Minh,Phường Bàn Cờ
+27,whole,27163,27163,Phường 15,Quận 10,Thành phố Hồ Chí Minh,Phường Hòa Hưng
+27,whole,27166,27163,Phường 13,Quận 10,Thành phố Hồ Chí Minh,Phường Hòa Hưng
+27,rest,27169,27163,Phường 14,Quận 10,Thành phố Hồ Chí Minh,Phường Hòa Hưng
+25,part,27169,27169,Phường 14,Quận 10,Thành phố Hồ Chí Minh,Phường Diên Hồng
+27,whole,27172,27163,Phường 12,Quận 10,Thành phố Hồ Chí Minh,Phường Hòa Hưng
+26,whole,27178,27190,Phường 10,Quận 10,Thành phố Hồ Chí Minh,Phường Vườn Lài
+26,whole,27181,27190,Phường 9,Quận 10,Thành phố Hồ Chí Minh,Phường Vườn Lài
+26,whole,27184,27190,Phường 1,Quận 10,Thành phố Hồ Chí Minh,Phường Vườn Lài
+25,whole,27187,27169,Phường 8,Quận 10,Thành phố Hồ Chí Minh,Phường Diên Hồng
+26,whole,27190,27190,Phường 2,Quận 10,Thành phố Hồ Chí Minh,Phường Vườn Lài
+26,whole,27193,27190,Phường 4,Quận 10,Thành phố Hồ Chí Minh,Phường Vườn Lài
+25,whole,27202,27169,Phường 6,Quận 10,Thành phố Hồ Chí Minh,Phường Diên Hồng
+31,whole,27208,27226,Phường 15,Quận 11,Thành phố Hồ Chí Minh,Phường Phú Thọ
+30,whole,27211,27211,Phường 5,Quận 11,Thành phố Hồ Chí Minh,Phường Hòa Bình
+30,whole,27214,27211,Phường 14,Quận 11,Thành phố Hồ Chí Minh,Phường Hòa Bình
+29,whole,27220,27232,Phường 3,Quận 11,Thành phố Hồ Chí Minh,Phường Bình Thới
+31,whole,27226,27226,Phường 11,Quận 11,Thành phố Hồ Chí Minh,Phường Phú Thọ
+31,rest,27229,27226,Phường 8,Quận 11,Thành phố Hồ Chí Minh,Phường Phú Thọ
+29,part,27229,27232,Phường 8,Quận 11,Thành phố Hồ Chí Minh,Phường Bình Thới
+29,whole,27232,27232,Phường 10,Quận 11,Thành phố Hồ Chí Minh,Phường Bình Thới
+28,whole,27238,27238,Phường 7,Quận 11,Thành phố Hồ Chí Minh,Phường Minh Phụng
+28,whole,27247,27238,Phường 1,Quận 11,Thành phố Hồ Chí Minh,Phường Minh Phụng
+28,whole,27253,27238,Phường 16,Quận 11,Thành phố Hồ Chí Minh,Phường Minh Phụng
+8,whole,27259,27259,Phường 13,Quận 4,Thành phố Hồ Chí Minh,Phường Xóm Chiếu
+9,whole,27265,27265,Phường 9,Quận 4,Thành phố Hồ Chí Minh,Phường Khánh Hội
+9,whole,27271,27265,Phường 8,Quận 4,Thành phố Hồ Chí Minh,Phường Khánh Hội
+8,whole,27277,27259,Phường 18,Quận 4,Thành phố Hồ Chí Minh,Phường Xóm Chiếu
+9,part,27283,27265,Phường 4,Quận 4,Thành phố Hồ Chí Minh,Phường Khánh Hội
+10,rest,27283,27286,Phường 4,Quận 4,Thành phố Hồ Chí Minh,Phường Vĩnh Hội
+10,whole,27286,27286,Phường 3,Quận 4,Thành phố Hồ Chí Minh,Phường Vĩnh Hội
+8,whole,27289,27259,Phường 16,Quận 4,Thành phố Hồ Chí Minh,Phường Xóm Chiếu
+9,part,27292,27265,Phường 2,Quận 4,Thành phố Hồ Chí Minh,Phường Khánh Hội
+10,rest,27292,27286,Phường 2,Quận 4,Thành phố Hồ Chí Minh,Phường Vĩnh Hội
+8,part,27295,27259,Phường 15,Quận 4,Thành phố Hồ Chí Minh,Phường Xóm Chiếu
+9,rest,27295,27265,Phường 15,Quận 4,Thành phố Hồ Chí Minh,Phường Khánh Hội
+10,whole,27298,27286,Phường 1,Quận 4,Thành phố Hồ Chí Minh,Phường Vĩnh Hội
+11,whole,27301,27301,Phường 4,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Quán
+12,whole,27304,27316,Phường 9,Quận 5,Thành phố Hồ Chí Minh,Phường An Đông
+11,whole,27307,27301,Phường 2,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Quán
+13,whole,27310,27343,Phường 12,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Lớn
+12,whole,27316,27316,Phường 7,Quận 5,Thành phố Hồ Chí Minh,Phường An Đông
+11,whole,27325,27301,Phường 1,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Quán
+13,whole,27328,27343,Phường 11,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Lớn
+13,whole,27331,27343,Phường 14,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Lớn
+12,whole,27334,27316,Phường 5,Quận 5,Thành phố Hồ Chí Minh,Phường An Đông
+13,whole,27343,27343,Phường 13,Quận 5,Thành phố Hồ Chí Minh,Phường Chợ Lớn
+17,whole,27346,27349,Phường 14,Quận 6,Thành phố Hồ Chí Minh,Phường Phú Lâm
+17,whole,27349,27349,Phường 13,Quận 6,Thành phố Hồ Chí Minh,Phường Phú Lâm
+14,whole,27352,27367,Phường 9,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Tây
+17,whole,27358,27349,Phường 12,Quận 6,Thành phố Hồ Chí Minh,Phường Phú Lâm
+16,whole,27364,27364,Phường 11,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Phú
+14,whole,27367,27367,Phường 2,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Tây
+15,whole,27373,27373,Phường 1,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Tiên
+15,whole,27376,27373,Phường 8,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Tiên
+15,whole,27382,27373,Phường 7,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Tiên
+16,whole,27385,27364,Phường 10,Quận 6,Thành phố Hồ Chí Minh,Phường Bình Phú
+22,whole,27397,27418,Phường Rạch Ông,Quận 8,Thành phố Hồ Chí Minh,Phường Chánh Hưng
+22,whole,27403,27418,Phường Hưng Phú,Quận 8,Thành phố Hồ Chí Minh,Phường Chánh Hưng
+22,whole,27409,27418,Phường 4,Quận 8,Thành phố Hồ Chí Minh,Phường Chánh Hưng
+23,whole,27415,27427,Phường Xóm Củi,Quận 8,Thành phố Hồ Chí Minh,Phường Phú Định
+22,part,27418,27418,Phường 5,Quận 8,Thành phố Hồ Chí Minh,Phường Chánh Hưng
+24,rest,27418,27424,Phường 5,Quận 8,Thành phố Hồ Chí Minh,Phường Bình Đông
+23,whole,27421,27427,Phường 14,Quận 8,Thành phố Hồ Chí Minh,Phường Phú Định
+24,whole,27424,27424,Phường 6,Quận 8,Thành phố Hồ Chí Minh,Phường Bình Đông
+23,whole,27427,27427,Phường 15,Quận 8,Thành phố Hồ Chí Minh,Phường Phú Định
+16,part,27430,27364,Phường 16,Quận 8,Thành phố Hồ Chí Minh,Phường Bình Phú
+23,part,27430,27427,Phường 16,Quận 8,Thành phố Hồ Chí Minh,Phường Phú Định
+116,rest,27430,27595,Phường 16,Quận 8,Thành phố Hồ Chí Minh,Xã Tân Nhựt
+24,part,27433,27424,Phường 7,Quận 8,Thành phố Hồ Chí Minh,Phường Bình Đông
+119,rest,27433,27619,Phường 7,Quận 8,Thành phố Hồ Chí Minh,Xã Bình Hưng
+41,whole,27436,27439,Phường Bình Hưng Hòa,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Hưng Hòa
+41,rest,27439,27439,Phường Bình Hưng Hoà A,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Hưng Hòa
+40,part,27439,27448,Phường Bình Hưng Hoà A,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Trị Đông
+38,whole,27442,27442,Phường Bình Hưng Hoà B,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Tân
+40,whole,27445,27448,Phường Bình Trị Đông,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Trị Đông
+38,part,27448,27442,Phường Bình Trị Đông A,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Tân
+40,rest,27448,27448,Phường Bình Trị Đông A,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Trị Đông
+37,whole,27451,27460,Phường Bình Trị Đông B,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường An Lạc
+38,part,27454,27442,Phường Tân Tạo,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Bình Tân
+39,part,27454,27457,Phường Tân Tạo,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Tân Tạo
+114,rest,27454,27604,Phường Tân Tạo,Quận Bình Tân,Thành phố Hồ Chí Minh,Xã Tân Vĩnh Lộc
+39,part,27457,27457,Phường Tân Tạo A,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường Tân Tạo
+116,rest,27457,27595,Phường Tân Tạo A,Quận Bình Tân,Thành phố Hồ Chí Minh,Xã Tân Nhựt
+37,whole,27460,27460,Phường An Lạc,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường An Lạc
+37,whole,27463,27460,Phường An Lạc A,Quận Bình Tân,Thành phố Hồ Chí Minh,Phường An Lạc
+18,whole,27466,27478,Phường Tân Thuận Đông,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Thuận
+18,whole,27469,27478,Phường Tân Thuận Tây,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Thuận
+21,whole,27472,27475,Phường Tân Kiểng,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Hưng
+21,whole,27475,27475,Phường Tân Hưng,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Hưng
+18,whole,27478,27478,Phường Bình Thuận,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Thuận
+21,whole,27481,27475,Phường Tân Quy,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Hưng
+19,whole,27484,27484,Phường Phú Thuận,Quận 7,Thành phố Hồ Chí Minh,Phường Phú Thuận
+20,whole,27487,27487,Phường Tân Phú,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Mỹ
+21,whole,27490,27475,Phường Tân Phong,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Hưng
+19,part,27493,27484,Phường Phú Mỹ,Quận 7,Thành phố Hồ Chí Minh,Phường Phú Thuận
+20,rest,27493,27487,Phường Phú Mỹ,Quận 7,Thành phố Hồ Chí Minh,Phường Tân Mỹ
+124,whole,27496,27496,Thị trấn Củ Chi,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Tân An Hội
+126,whole,27499,27508,Xã Phú Mỹ Hưng,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã An Nhơn Tây
+126,whole,27502,27508,Xã An Phú,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã An Nhơn Tây
+125,whole,27505,27526,Xã Trung Lập Thượng,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Thái Mỹ
+126,whole,27508,27508,Xã An Nhơn Tây,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã An Nhơn Tây
+127,whole,27511,27511,Xã Nhuận Đức,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Nhuận Đức
+127,whole,27514,27511,Xã Phạm Văn Cội,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Nhuận Đức
+128,whole,27517,27541,Xã Phú Hòa Đông,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Phú Hòa Đông
+127,whole,27520,27511,Xã Trung Lập Hạ,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Nhuận Đức
+129,whole,27523,27544,Xã Trung An,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Bình Mỹ
+125,whole,27526,27526,Xã Phước Thạnh,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Thái Mỹ
+124,whole,27529,27496,Xã Phước Hiệp,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Tân An Hội
+124,whole,27532,27496,Xã Tân An Hội,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Tân An Hội
+123,whole,27535,27553,Xã Phước Vĩnh An,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Củ Chi
+125,whole,27538,27526,Xã Thái Mỹ,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Thái Mỹ
+128,whole,27541,27541,Xã Tân Thạnh Tây,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Phú Hòa Đông
+129,whole,27544,27544,Xã Hòa Phú,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Bình Mỹ
+128,whole,27547,27541,Xã Tân Thạnh Đông,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Phú Hòa Đông
+129,whole,27550,27544,Xã Bình Mỹ,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Bình Mỹ
+123,whole,27553,27553,Xã Tân Phú Trung,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Củ Chi
+123,whole,27556,27553,Xã Tân Thông Hội,Huyện Củ Chi,Thành phố Hồ Chí Minh,Xã Củ Chi
+131,whole,27559,27559,Thị trấn Hóc Môn,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Hóc Môn
+131,whole,27562,27559,Xã Tân Hiệp,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Hóc Môn
+130,whole,27565,27568,Xã Nhị Bình,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Đông Thạnh
+130,whole,27568,27568,Xã Đông Thạnh,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Đông Thạnh
+132,whole,27571,27577,Xã Tân Thới Nhì,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Xuân Thới Sơn
+130,whole,27574,27568,Xã Thới Tam Thôn,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Đông Thạnh
+132,whole,27577,27577,Xã Xuân Thới Sơn,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Xuân Thới Sơn
+131,whole,27580,27559,Xã Tân Xuân,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Hóc Môn
+132,whole,27583,27577,Xã Xuân Thới Đông,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Xuân Thới Sơn
+133,whole,27586,27592,Xã Trung Chánh,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Bà Điểm
+133,whole,27589,27592,Xã Xuân Thới Thượng,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Bà Điểm
+133,whole,27592,27592,Xã Bà Điểm,Huyện Hóc Môn,Thành phố Hồ Chí Minh,Xã Bà Điểm
+116,whole,27595,27595,Thị trấn Tân Túc,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Tân Nhựt
+113,part,27598,27601,Xã Phạm Văn Hai,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Vĩnh Lộc
+114,rest,27598,27604,Xã Phạm Văn Hai,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Tân Vĩnh Lộc
+113,whole,27601,27601,Xã Vĩnh Lộc A,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Vĩnh Lộc
+114,whole,27604,27604,Xã Vĩnh Lộc B,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Tân Vĩnh Lộc
+115,whole,27607,27610,Xã Bình Lợi,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Lợi
+115,whole,27610,27610,Xã Lê Minh Xuân,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Lợi
+116,whole,27613,27595,Xã Tân Nhựt,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Tân Nhựt
+39,part,27616,27457,Xã Tân Kiên,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Phường Tân Tạo
+116,rest,27616,27595,Xã Tân Kiên,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Tân Nhựt
+119,whole,27619,27619,Xã Bình Hưng,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Hưng
+119,whole,27622,27619,Xã Phong Phú,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Hưng
+24,part,27625,27424,Xã An Phú Tây,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Phường Bình Đông
+117,rest,27625,27637,Xã An Phú Tây,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Chánh
+118,whole,27628,27628,Xã Hưng Long,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Hưng Long
+118,whole,27631,27628,Xã Đa Phước,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Hưng Long
+117,whole,27634,27637,Xã Tân Quý Tây,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Chánh
+117,whole,27637,27637,Xã Bình Chánh,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Bình Chánh
+118,whole,27640,27628,Xã Quy Đức,Huyện Bình Chánh,Thành phố Hồ Chí Minh,Xã Hưng Long
+134,whole,27643,27655,Thị trấn Nhà Bè,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Nhà Bè
+134,whole,27646,27655,Xã Phước Kiển,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Nhà Bè
+134,whole,27649,27655,Xã Phước Lộc,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Nhà Bè
+135,whole,27652,27658,Xã Nhơn Đức,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Hiệp Phước
+134,whole,27655,27655,Xã Phú Xuân,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Nhà Bè
+135,whole,27658,27658,Xã Long Thới,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Hiệp Phước
+135,whole,27661,27658,Xã Hiệp Phước,Huyện Nhà Bè,Thành phố Hồ Chí Minh,Xã Hiệp Phước
+122,whole,27664,27664,Thị trấn Cần Thạnh,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã Cần Giờ
+120,whole,27667,27667,Xã Bình Khánh,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã Bình Khánh
+120,whole,27670,27667,Xã Tam Thôn Hiệp,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã Bình Khánh
+120,part,27673,27667,Xã An Thới Đông,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã Bình Khánh
+121,rest,27673,27673,Xã An Thới Đông,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã An Thới Đông
+164,unchanged,27676,27676,Xã Thạnh An,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã Thạnh An
+122,whole,27679,27664,Xã Long Hòa,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã Cần Giờ
+121,whole,27682,27673,Xã Lý Nhơn,Huyện Cần Giờ,Thành phố Hồ Chí Minh,Xã An Thới Đông

@@ -1,0 +1,11 @@
+{
+ "model": "lightgbm",
+ "features": 36,
+ "search": "grid_search",
+ "setting": "num_leaves=127, learning_rate=0.03",
+ "parameters": {
+  "num_leaves": 127,
+  "learning_rate": 0.03
+ },
+ "trees": 1000
+}

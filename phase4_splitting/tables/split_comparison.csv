@@ -1,0 +1,7 @@
+method,set,listings,listings_pct,groups,groups_pct,nhatot,nhatot_pct,alonhadat,alonhadat_pct,cross_source_groups,shared_record_id,shared_house_group_id
+random group,all,19273,100.0,18356,100.0,18385,95.39,888,4.61,65,0,0
+random group,development,15444,80.13,14684,80.0,14724,95.34,720,4.66,55,0,0
+random group,test,3829,19.87,3672,20.0,3661,95.61,168,4.39,10,0,0
+source-stratified group,all,19273,100.0,18356,100.0,18385,95.39,888,4.61,65,0,0
+source-stratified group,development,15422,80.02,14686,80.01,14712,95.4,710,4.6,50,0,0
+source-stratified group,test,3851,19.98,3670,19.99,3673,95.38,178,4.62,15,0,0

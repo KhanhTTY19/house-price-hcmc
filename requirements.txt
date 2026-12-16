@@ -1,0 +1,22 @@
+# Python 3.10
+pandas==2.1.4
+numpy==1.24.3
+scipy==1.15.3
+scikit-learn==1.3.2
+statsmodels==0.14.1
+lightgbm==4.7.0
+xgboost==3.2.0
+catboost==1.2.10
+joblib==1.6.0
+osmium==4.4.0
+shapely==2.1.2
+pyproj==3.7.1
+matplotlib==3.8.2
+tabulate==0.9.0        # tables of the cleaning reports
+# notebook of Phase 5
+seaborn==0.13.2
+jupyter
+# collection of the listings
+requests
+beautifulsoup4
+selenium

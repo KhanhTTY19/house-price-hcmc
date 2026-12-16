@@ -1,0 +1,30 @@
+attribute,category,listings,pct_of_all,pct_of_stated
+house_type_std,Alley house,10329,66.88,66.88
+house_type_std,Street-front house,4174,27.03,27.03
+house_type_std,Villa / row house,941,6.09,6.09
+plot_shape,(missing),11144,72.16,
+plot_shape,Wider at the back,3310,21.43,76.98
+plot_shape,Regular,921,5.96,21.42
+plot_shape,Narrower at the back,69,0.45,1.6
+legal_status,Title certificate,11765,76.18,93.26
+legal_status,(missing),2829,18.32,
+legal_status,Shared title / bailiff record,648,4.2,5.14
+legal_status,Title pending,88,0.57,0.7
+legal_status,Handwritten papers,87,0.56,0.69
+legal_status,No title,21,0.14,0.17
+legal_status,Valid papers (unspecified),6,0.04,0.05
+direction,(missing),11233,72.73,
+direction,South-east,818,5.3,19.43
+direction,East,536,3.47,12.73
+direction,South,522,3.38,12.4
+direction,West,488,3.16,11.59
+direction,South-west,478,3.1,11.35
+direction,North-east,473,3.06,11.23
+direction,North-west,460,2.98,10.92
+direction,North,436,2.82,10.35
+furnishing,(missing),7908,51.2,
+furnishing,Full,5647,36.56,74.93
+furnishing,Basic,1889,12.23,25.07
+condition,(missing),12417,80.4,
+condition,New,2641,17.1,87.25
+condition,Old,386,2.5,12.75

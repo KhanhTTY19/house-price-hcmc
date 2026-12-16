@@ -1,0 +1,84 @@
+column,category,type,unit,meaning,integration,nhatot_filled_pct,alonhadat_filled_pct
+price_vnd,target,float64,VND,Total asking price (VND): the target.,take as is,100.0,100.0
+land_area_m2,candidate,float64,m²,Land area.,take as is,100.0,100.0
+width_m,candidate,float64,m,Width of the plot (frontage).,take as is,87.1,92.6
+length_m,candidate,float64,m,Length (depth) of the plot.,take as is,84.6,91.1
+floors,candidate,float64,count,"Floors = ground floor + upper floors; lửng, sân thượng, tum, hầm not counted.",take as is,90.9,98.8
+bedrooms,candidate,float64,count,"Bedrooms. Nhà Tốt box 11 = 'more than 10': the exact text number replaces it when given, else 11 is kept with bedrooms_is_more_than_10.",take as is,98.7,97.7
+toilets,candidate,float64,count,"Toilets / bathrooms. Nhà Tốt box 7 = '7 or more': the exact text number replaces it when given, else 7 is kept with toilets_is_7_or_more.",take as is,78.4,28.3
+house_type_std,candidate,object,Nhà hẻm | Nhà mặt tiền | Biệt thự/Nhà liền kề,Common house type.,take as is,100.0,100.0
+car_access,candidate,boolean,true / false / null,A car reaches the house. Null = not stated (NOT false).,take as is,54.3,29.1
+road_width_m,candidate,float64,m,"one column in m; the two origins differ, see road_width_src",harmonise,29.5,99.7
+legal_status,candidate,object,6 labels,"Legal papers. `Giấy tờ hợp lệ` (Alonhadat) is its own label, not merged into `Đã có sổ`.",take as is,81.4,86.8
+direction,candidate,object,8 directions,Direction the house faces.,take as is,27.9,15.1
+furnishing,candidate,object,Full | Basic,Furnishing.,take as is,50.8,12.0
+condition,candidate,object,new | old,House condition.,take as is,19.9,11.7
+corner_or_two_fronts,candidate,boolean,true / null,Corner lot or two frontages. Null = not stated.,take as is,8.2,12.8
+has_elevator,candidate,boolean,true / false / null,Elevator. Null = not stated.,take as is,3.9,8.1
+has_rooftop,candidate,boolean,true / null,Rooftop terrace. Null = not stated.,take as is,22.7,49.8
+has_mezzanine,candidate,boolean,true / null,Mezzanine. Null = not stated.,take as is,13.5,10.0
+completion_cert,candidate,boolean,true / false / null,Hoàn công. Null = not stated.,take as is,26.3,24.0
+plot_shape,candidate,object,nở hậu | tóp hậu | vuông vức,"Plot shape: wider at the back (nở hậu), narrower at the back (tóp hậu) or regular (vuông vức).",take as is,28.1,27.3
+floor_area_m2,candidate,float64,m²,Total floor area (diện tích sử dụng / sàn).,take as is,44.0,4.4
+alley_through,candidate,boolean,true / false / null,The alley in front goes through to other roads (true) or is a dead end (false). Alley houses only.,take as is,11.7,7.8
+dist_to_frontage_m,candidate,float64,m,"Distance from the house to the main street front, as stated. Alley houses only.",take as is,6.1,3.0
+wide_access,candidate,boolean,true / null,The road / alley at the house lets two cars pass or a truck in.,take as is,6.5,6.6
+car_parking_in_house,candidate,boolean,true / null,A car can be parked inside the house or on the plot (garage).,take as is,7.5,6.2
+street_key,candidate,object,,old district | street name; numbered streets: old district | ward_old_code | street name; missing when a part is missing,harmonise,96.8,99.3
+first_posted_at,candidate,datetime64[ns],timestamp,Nhà Tốt: first time on the site. Not filled from any other date when empty.,one source,82.7,0.0
+last_refreshed_at,candidate,datetime64[ns],timestamp,Nhà Tốt: last time the seller pushed the listing up.,one source,100.0,0.0
+posted_at,candidate,datetime64[ns],date,Alonhadat: posting date shown on the site.,one source,0.0,100.0
+latitude_raw,candidate,float64,degrees,"Latitude of the listing's map point (Nhà Tốt), empty when missing or outside the boxes.",one source,99.9,0.0
+longitude_raw,candidate,float64,degrees,"Longitude of the listing's map point (Nhà Tốt), empty when missing or outside the boxes.",one source,99.9,0.0
+district_old_ref,candidate,text,,official name of the old district (list of 30/06/2025); from district_old,new,100.0,100.0
+ward_new_code,candidate,text,,official code of the new ward; missing when the evidence does not give exactly one,new,88.0,92.2
+record_id,metadata,object,,"Listing id with the source prefix (nt: / al:), unique; the key back to the raw file.",take as is,100.0,100.0
+source,metadata,object,nhatot | alonhadat,Source of the listing.,take as is,100.0,100.0
+price_src,metadata,object,,"How the price was read: the price field, or unit price x land area.",take as is,100.0,100.0
+price_flag_site_invalid,metadata,boolean,true / false,"Nhà Tốt: the site itself marks the price as not valid. Missing for Alonhadat, which has no such mark.",one source,100.0,0.0
+price_original_vnd,metadata,float64,VND,Nhà Tốt: an earlier price of the same listing. Derived from the target: never a feature.,one source,100.0,0.0
+price_change_vnd,metadata,float64,VND,Nhà Tốt: price change. Derived from the target: never a feature.,one source,100.0,0.0
+price_text_check,metadata,object,,"Price stated in the text against price_vnd: match (<=5%), differs 5-50%, differs >50%, or no single text price (no_amount, no_total, ambiguous).",take as is,100.0,100.0
+land_area_src,metadata,object,,Origin of land_area_m2.,take as is,100.0,100.0
+width_length_src,metadata,object,,Origin of width_m / length_m.,take as is,87.1,92.8
+wl_conflict,metadata,object,A | B | C,"Class of a width x length vs area conflict (A, B, C), when there was one.",take as is,1.2,1.6
+floors_src,metadata,object,,Origin of floors.,take as is,90.9,98.8
+bedrooms_src,metadata,object,,Origin of bedrooms.,take as is,98.7,97.7
+bedrooms_is_more_than_10,metadata,boolean,true / false,"True: Nhà Tốt box 'more than 10', bedrooms = 11 is a lower bound. False for Alonhadat, whose box has no cap.",take as is,100.0,100.0
+toilets_src,metadata,object,,Origin of toilets.,take as is,78.4,28.3
+toilets_is_7_or_more,metadata,boolean,true / false,"True: Nhà Tốt box '7 or more', toilets = 7 is a lower bound. False for Alonhadat.",take as is,100.0,100.0
+house_type,metadata,object,,The source's own house-type label.,take as is,100.0,100.0
+house_type_std_src,metadata,object,,Origin of house_type_std.,take as is,100.0,100.0
+car_access_src,metadata,object,,Origin of car_access.,take as is,54.3,29.1
+road_width_src,metadata,object,,Origin of road_width_m: text (Nhà Tốt) or field (Alonhadat).,harmonise,29.5,99.7
+legal_status_src,metadata,object,,Origin of legal_status.,take as is,81.4,86.8
+direction_src,metadata,object,,Origin of direction.,take as is,27.9,15.1
+furnishing_src,metadata,object,,Origin of furnishing.,take as is,50.8,12.0
+has_rooftop_src,metadata,object,tick | text | tick+text,"Origin of has_rooftop: text (Nhà Tốt); tick, text or tick+text (Alonhadat).",harmonise,22.7,49.8
+plot_shape_src,metadata,object,tick | text | tick+text,Origin of plot_shape.,take as is,28.1,27.3
+floor_area_src,metadata,object,field | text,Origin of floor_area_m2.,take as is,44.0,4.4
+province_old,metadata,object,,"Province before 1/7/2025, official name.",harmonise,100.0,100.0
+district_old,metadata,object,,"District (old system), source string.",take as is,100.0,100.0
+ward_old,metadata,object,,"Ward (old system), source string.",take as is,99.9,100.0
+province_new,metadata,object,,"Province after 1/7/2025, official name.",harmonise,100.0,100.0
+ward_new,metadata,object,,"Ward after 1/7/2025, source string.",take as is,100.0,100.0
+street,metadata,object,,"Street, source string.",take as is,97.7,99.7
+house_number,metadata,object,,"House number, source string.",take as is,11.7,3.3
+title,metadata,object,,Listing title. Kept for entity resolution.,take as is,100.0,100.0
+description,metadata,object,,Listing description. Kept for entity resolution.,take as is,100.0,100.0
+scope_review,metadata,object,,"Doubt about the scope left by the cleaning (rental asset?, 10+ bedrooms ...).",take as is,2.8,9.7
+n_identical_posts,metadata,Int64,count,Identical posts collapsed into this row inside the source.,take as is,100.0,100.0
+tick_car_alley,metadata,boolean,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: car alley.,one source,100.0,0.0
+tick_wider_at_back,metadata,boolean,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: wider at the back.,one source,100.0,0.0
+tick_narrower_at_back,metadata,boolean,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: narrower at the back.,one source,100.0,0.0
+tick_no_completion_cert,metadata,boolean,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: no completion certificate.,one source,100.0,0.0
+tick_dilapidated,metadata,boolean,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: dilapidated house.,one source,100.0,0.0
+road_width_word,metadata,object,đường | hẻm | ngõ | kiệt,Nhà Tốt: the word (đường / hẻm …) the road width was read with.,one source,29.5,0.0
+location_id,metadata,object,,Nhà Tốt map point id (osm:… or empty),one source,53.8,0.0
+url,metadata,object,,Page of the listing on the site (tracing only).,take as is,100.0,100.0
+coord_raw_original,metadata,object,"text 'lat,lon'","The listing point as the source wrote it (Nhà Tốt `location`, 7 decimals), unchanged.",one source,100.0,0.0
+coord_raw_status,metadata,object,in_box | out_of_box | missing,Result of the range check of the Nhà Tốt map point: in_box / out_of_box / missing.,one source,100.0,0.0
+coord_raw_origin,metadata,object,osm_object | site_point,"Origin of the listing point: the site's location_id names an OpenStreetMap object, or not.",one source,100.0,0.0
+ward_new_status,metadata,text,,how ward_new_code was obtained or why it is missing: confirmed | new ward only | from text | corrected | ambiguous | conflict,new,100.0,100.0
+ward_old_code,metadata,text,,official code of the old ward in the list of 30/06/2025; missing unless exactly one unit is possible,new,97.7,83.2
+house_group_id,metadata,text,,"id of the estimated house group from entity resolution: listings judged likely to be the same house share it, every other listing has its own; not a verified house identity; for group splitting, never a feature",new,100.0,100.0

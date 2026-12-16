@@ -1,0 +1,75 @@
+value,method,all,development,test,all_pct,development_pct,test_pct,test_minus_all_pp,share_in_test_pct
+Huyện Bàu Bàng,random group,13,10,3,0.07,0.06,0.08,0.01,23.08
+Huyện Bình Chánh,random group,431,346,85,2.24,2.24,2.22,-0.02,19.72
+Huyện Bắc Tân Uyên,random group,3,2,1,0.02,0.01,0.03,0.01,33.33
+Huyện Châu Đức,random group,7,5,2,0.04,0.03,0.05,0.02,28.57
+Huyện Cần Giờ,random group,12,11,1,0.06,0.07,0.03,-0.04,8.33
+Huyện Củ Chi,random group,230,189,41,1.19,1.22,1.07,-0.12,17.83
+Huyện Dầu Tiếng,random group,9,7,2,0.05,0.05,0.05,0.01,22.22
+Huyện Hóc Môn,random group,669,541,128,3.47,3.5,3.34,-0.13,19.13
+Huyện Long Đất,random group,22,18,4,0.11,0.12,0.1,-0.01,18.18
+Huyện Nhà Bè,random group,565,472,93,2.93,3.06,2.43,-0.5,16.46
+Huyện Phú Giáo,random group,4,2,2,0.02,0.01,0.05,0.03,50.0
+Huyện Xuyên Mộc,random group,13,10,3,0.07,0.06,0.08,0.01,23.08
+Quận 1,random group,294,235,59,1.53,1.52,1.54,0.02,20.07
+Quận 10,random group,476,373,103,2.47,2.42,2.69,0.22,21.64
+Quận 11,random group,346,269,77,1.8,1.74,2.01,0.22,22.25
+Quận 12,random group,1552,1225,327,8.05,7.93,8.54,0.49,21.07
+Quận 3,random group,368,306,62,1.91,1.98,1.62,-0.29,16.85
+Quận 4,random group,244,194,50,1.27,1.26,1.31,0.04,20.49
+Quận 5,random group,148,118,30,0.77,0.76,0.78,0.02,20.27
+Quận 6,random group,629,507,122,3.26,3.28,3.19,-0.08,19.4
+Quận 7,random group,869,688,181,4.51,4.45,4.73,0.22,20.83
+Quận 8,random group,1261,996,265,6.54,6.45,6.92,0.38,21.02
+Quận Bình Thạnh,random group,1076,853,223,5.58,5.52,5.82,0.24,20.72
+Quận Bình Tân,random group,2088,1666,422,10.83,10.79,11.02,0.19,20.21
+Quận Gò Vấp,random group,1832,1476,356,9.51,9.56,9.3,-0.21,19.43
+Quận Phú Nhuận,random group,535,432,103,2.78,2.8,2.69,-0.09,19.25
+Quận Tân Bình,random group,1016,817,199,5.27,5.29,5.2,-0.07,19.59
+Quận Tân Phú,random group,1335,1078,257,6.93,6.98,6.71,-0.21,19.25
+Thành phố Bà Rịa,random group,20,18,2,0.1,0.12,0.05,-0.05,10.0
+Thành phố Bến Cát,random group,154,126,28,0.8,0.82,0.73,-0.07,18.18
+Thành phố Dĩ An,random group,430,341,89,2.23,2.21,2.32,0.09,20.7
+Thành phố Phú Mỹ,random group,26,19,7,0.13,0.12,0.18,0.05,26.92
+Thành phố Thuận An,random group,360,288,72,1.87,1.86,1.88,0.01,20.0
+Thành phố Thủ Dầu Một,random group,422,338,84,2.19,2.19,2.19,0.0,19.91
+Thành phố Thủ Đức,random group,1554,1263,291,8.06,8.18,7.6,-0.46,18.73
+Thành phố Tân Uyên,random group,135,106,29,0.7,0.69,0.76,0.06,21.48
+Thành phố Vũng Tàu,random group,125,99,26,0.65,0.64,0.68,0.03,20.8
+Huyện Bàu Bàng,source-stratified group,13,11,2,0.07,0.07,0.05,-0.02,15.38
+Huyện Bình Chánh,source-stratified group,431,335,96,2.24,2.17,2.49,0.26,22.27
+Huyện Bắc Tân Uyên,source-stratified group,3,3,0,0.02,0.02,0.0,-0.02,0.0
+Huyện Châu Đức,source-stratified group,7,5,2,0.04,0.03,0.05,0.02,28.57
+Huyện Cần Giờ,source-stratified group,12,10,2,0.06,0.06,0.05,-0.01,16.67
+Huyện Củ Chi,source-stratified group,230,184,46,1.19,1.19,1.19,0.0,20.0
+Huyện Dầu Tiếng,source-stratified group,9,6,3,0.05,0.04,0.08,0.03,33.33
+Huyện Hóc Môn,source-stratified group,669,539,130,3.47,3.5,3.38,-0.1,19.43
+Huyện Long Đất,source-stratified group,22,20,2,0.11,0.13,0.05,-0.06,9.09
+Huyện Nhà Bè,source-stratified group,565,448,117,2.93,2.9,3.04,0.11,20.71
+Huyện Phú Giáo,source-stratified group,4,3,1,0.02,0.02,0.03,0.01,25.0
+Huyện Xuyên Mộc,source-stratified group,13,9,4,0.07,0.06,0.1,0.04,30.77
+Quận 1,source-stratified group,294,227,67,1.53,1.47,1.74,0.21,22.79
+Quận 10,source-stratified group,476,386,90,2.47,2.5,2.34,-0.13,18.91
+Quận 11,source-stratified group,346,265,81,1.8,1.72,2.1,0.31,23.41
+Quận 12,source-stratified group,1552,1272,280,8.05,8.25,7.27,-0.78,18.04
+Quận 3,source-stratified group,368,288,80,1.91,1.87,2.08,0.17,21.74
+Quận 4,source-stratified group,244,198,46,1.27,1.28,1.19,-0.07,18.85
+Quận 5,source-stratified group,148,124,24,0.77,0.8,0.62,-0.14,16.22
+Quận 6,source-stratified group,629,504,125,3.26,3.27,3.25,-0.02,19.87
+Quận 7,source-stratified group,869,681,188,4.51,4.42,4.88,0.37,21.63
+Quận 8,source-stratified group,1261,1012,249,6.54,6.56,6.47,-0.08,19.75
+Quận Bình Thạnh,source-stratified group,1076,849,227,5.58,5.51,5.89,0.31,21.1
+Quận Bình Tân,source-stratified group,2088,1651,437,10.83,10.71,11.35,0.51,20.93
+Quận Gò Vấp,source-stratified group,1832,1474,358,9.51,9.56,9.3,-0.21,19.54
+Quận Phú Nhuận,source-stratified group,535,437,98,2.78,2.83,2.54,-0.23,18.32
+Quận Tân Bình,source-stratified group,1016,826,190,5.27,5.36,4.93,-0.34,18.7
+Quận Tân Phú,source-stratified group,1335,1071,264,6.93,6.94,6.86,-0.07,19.78
+Thành phố Bà Rịa,source-stratified group,20,15,5,0.1,0.1,0.13,0.03,25.0
+Thành phố Bến Cát,source-stratified group,154,118,36,0.8,0.77,0.93,0.14,23.38
+Thành phố Dĩ An,source-stratified group,430,342,88,2.23,2.22,2.29,0.05,20.47
+Thành phố Phú Mỹ,source-stratified group,26,18,8,0.13,0.12,0.21,0.07,30.77
+Thành phố Thuận An,source-stratified group,360,293,67,1.87,1.9,1.74,-0.13,18.61
+Thành phố Thủ Dầu Một,source-stratified group,422,347,75,2.19,2.25,1.95,-0.24,17.77
+Thành phố Thủ Đức,source-stratified group,1554,1247,307,8.06,8.09,7.97,-0.09,19.76
+Thành phố Tân Uyên,source-stratified group,135,104,31,0.7,0.67,0.8,0.1,22.96
+Thành phố Vũng Tàu,source-stratified group,125,100,25,0.65,0.65,0.65,0.0,20.0

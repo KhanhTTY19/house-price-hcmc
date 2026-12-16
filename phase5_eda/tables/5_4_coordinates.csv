@@ -1,0 +1,11 @@
+measure,value
+listings with a point (% of Nhà Tốt),99.9
+listings with a point (% of all),95.3
+distinct points,3554.0
+listings sharing their point with another listing (%),88.1
+listings on a point with 10 or more listings (%),51.5
+largest number of listings on one point,116.0
+point comes from a map object (osm_object) (%),53.6
+different street names on one shared point: share of shared points (%),20.2
+"shared points among map-object points (listings, %)",83.6
+"shared points among other points (listings, %)",93.3

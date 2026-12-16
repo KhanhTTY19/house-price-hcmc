@@ -1,0 +1,95 @@
+column,category,action,type,unit,nhatot_filled_pct,alonhadat_filled_pct,treatment
+price_vnd,target,take as is,float64,VND,100.0,100.0,"same meaning and unit (total asking price, VND) in both sources; never used to match or to merge listings"
+land_area_m2,candidate,take as is,float64,m²,100.0,100.0,"same definition, unit and labels in both clean tables"
+width_m,candidate,take as is,float64,m,87.1,92.6,"same definition, unit and labels in both clean tables"
+length_m,candidate,take as is,float64,m,84.6,91.1,"same definition, unit and labels in both clean tables"
+floors,candidate,take as is,float64,count,90.9,98.8,"same definition, unit and labels in both clean tables"
+bedrooms,candidate,take as is,float64,count,98.7,97.7,11 is a lower bound when bedrooms_is_more_than_10 is true
+toilets,candidate,take as is,float64,count,78.4,28.3,7 is a lower bound when toilets_is_7_or_more is true; coverage depends on the form of the site
+house_type_std,candidate,take as is,object,Nhà hẻm | Nhà mặt tiền | Biệt thự/Nhà liền kề,100.0,100.0,"three groups; Alonhadat has no villa / terraced label, so that group means ""Nhà Tốt only"""
+car_access,candidate,take as is,boolean,true / false / null,54.3,29.1,"same definition, unit and labels in both clean tables"
+road_width_m,candidate,harmonise,float64,m,29.5,99.7,"one column in m; the two origins differ, see road_width_src"
+legal_status,candidate,take as is,object,6 labels,81.4,86.8,"six labels; ""Giấy tờ hợp lệ"" (Alonhadat, 9 listings) stays its own label"
+direction,candidate,take as is,object,8 directions,27.9,15.1,"same definition, unit and labels in both clean tables"
+furnishing,candidate,take as is,object,Full | Basic,50.8,12.0,"same definition, unit and labels in both clean tables"
+condition,candidate,take as is,object,new | old,19.9,11.7,"same definition, unit and labels in both clean tables"
+corner_or_two_fronts,candidate,take as is,boolean,true / null,8.2,12.8,"same definition, unit and labels in both clean tables"
+has_elevator,candidate,take as is,boolean,true / false / null,3.9,8.1,"same definition, unit and labels in both clean tables"
+has_rooftop,candidate,take as is,boolean,true / null,22.7,49.8,value kept; origin in has_rooftop_src
+has_mezzanine,candidate,take as is,boolean,true / null,13.5,10.0,"same definition, unit and labels in both clean tables"
+completion_cert,candidate,take as is,boolean,true / false / null,26.3,24.0,"same definition, unit and labels in both clean tables"
+plot_shape,candidate,take as is,object,nở hậu | tóp hậu | vuông vức,28.1,27.3,"same definition, unit and labels in both clean tables"
+floor_area_m2,candidate,take as is,float64,m²,44.0,4.4,"same definition, unit and labels in both clean tables"
+alley_through,candidate,take as is,boolean,true / false / null,11.7,7.8,"same definition, unit and labels in both clean tables"
+dist_to_frontage_m,candidate,take as is,float64,m,6.1,3.0,"same definition, unit and labels in both clean tables"
+wide_access,candidate,take as is,boolean,true / null,6.5,6.6,"same definition, unit and labels in both clean tables"
+car_parking_in_house,candidate,take as is,boolean,true / null,7.5,6.2,"same definition, unit and labels in both clean tables"
+street_key,candidate,harmonise,object,,97.7,99.7,old district | street name; numbered streets: old district | ward_old_code | street name; missing when a part is missing
+first_posted_at,candidate,one source,datetime64[ns],timestamp,82.7,,Nhà Tốt only; missing for Alonhadat; not filled from another date
+last_refreshed_at,candidate,one source,datetime64[ns],timestamp,100.0,,Nhà Tốt only; missing for Alonhadat
+posted_at,candidate,one source,datetime64[ns],date,,100.0,Alonhadat only; missing for Nhà Tốt
+latitude_raw,candidate,one source,float64,degrees,99.9,,Nhà Tốt only; missing for Alonhadat
+longitude_raw,candidate,one source,float64,degrees,99.9,,Nhà Tốt only; missing for Alonhadat
+district_old_ref,candidate,new,text,,,,official name of the old district (list of 30/06/2025); from district_old
+ward_new_code,candidate,new,text,,,,official code of the new ward; missing when the evidence does not give exactly one
+record_id,metadata,take as is,object,,100.0,100.0,prefix nt: / al: keeps ids unique; the key back to the clean tables
+source,metadata,take as is,object,nhatot | alonhadat,100.0,100.0,"same definition, unit and labels in both clean tables"
+price_src,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+price_flag_site_invalid,metadata,one source,boolean,true / false,100.0,,Nhà Tốt only; missing (not False) for Alonhadat
+price_original_vnd,metadata,one source,float64,VND,100.0,,Nhà Tốt only; missing for the other source
+price_change_vnd,metadata,one source,float64,VND,100.0,,Nhà Tốt only; missing for the other source
+price_text_check,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+land_area_src,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+width_length_src,metadata,take as is,object,,87.1,92.8,"same definition, unit and labels in both clean tables"
+wl_conflict,metadata,take as is,object,A | B | C,1.2,1.6,"same definition, unit and labels in both clean tables"
+floors_src,metadata,take as is,object,,90.9,98.8,"same definition, unit and labels in both clean tables"
+bedrooms_src,metadata,take as is,object,,98.7,97.7,"same definition, unit and labels in both clean tables"
+bedrooms_is_more_than_10,metadata,take as is,boolean,true / false,100.0,100.0,"same definition, unit and labels in both clean tables"
+toilets_src,metadata,take as is,object,,78.4,28.3,"same definition, unit and labels in both clean tables"
+toilets_is_7_or_more,metadata,take as is,boolean,true / false,100.0,100.0,"same definition, unit and labels in both clean tables"
+house_type,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+house_type_std_src,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+car_access_src,metadata,take as is,object,,54.3,29.1,"same definition, unit and labels in both clean tables"
+road_width_src,metadata,harmonise,object,,,99.7,"Nhà Tốt has no such column: write ""text"" where road_width_m is present; Alonhadat keeps ""field"""
+legal_status_src,metadata,take as is,object,,81.4,86.8,"same definition, unit and labels in both clean tables"
+direction_src,metadata,take as is,object,,27.9,15.1,"same definition, unit and labels in both clean tables"
+furnishing_src,metadata,take as is,object,,50.8,12.0,"same definition, unit and labels in both clean tables"
+has_rooftop_src,metadata,harmonise,object,tick | text | tick+text,,49.8,"Nhà Tốt has no such column: write ""text"" where has_rooftop is present"
+plot_shape_src,metadata,take as is,object,tick | text | tick+text,28.1,27.3,"same definition, unit and labels in both clean tables"
+floor_area_src,metadata,take as is,object,field | text,44.0,4.4,"same definition, unit and labels in both clean tables"
+province_old,metadata,harmonise,object,,100.0,100.0,"one spelling per province (official names): TP.HCM, Bình Dương, Bà Rịa - Vũng Tàu"
+district_old,metadata,take as is,object,,100.0,100.0,source string for tracing; the common value is district_old_ref
+ward_old,metadata,take as is,object,,99.9,100.0,source string for tracing; the common value is ward_old_code
+province_new,metadata,harmonise,object,,100.0,100.0,"one spelling: ""Thành phố Hồ Chí Minh"""
+ward_new,metadata,take as is,object,,100.0,100.0,"source string for tracing, also where ward_new_code is left missing"
+street,metadata,take as is,object,,97.7,99.7,"same definition, unit and labels in both clean tables"
+house_number,metadata,take as is,object,,11.7,3.3,"same definition, unit and labels in both clean tables"
+title,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+description,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+scope_review,metadata,take as is,object,,2.8,9.7,"603 listings stay, flag kept"
+n_identical_posts,metadata,take as is,Int64,count,100.0,100.0,"same definition, unit and labels in both clean tables"
+tick_car_alley,metadata,one source,boolean,true = ticked / false = not ticked (not a denial),100.0,,Nhà Tốt only; missing for the other source
+tick_wider_at_back,metadata,one source,boolean,true = ticked / false = not ticked (not a denial),100.0,,Nhà Tốt only; missing for the other source
+tick_narrower_at_back,metadata,one source,boolean,true = ticked / false = not ticked (not a denial),100.0,,Nhà Tốt only; missing for the other source
+tick_no_completion_cert,metadata,one source,boolean,true = ticked / false = not ticked (not a denial),100.0,,Nhà Tốt only; missing for the other source
+tick_dilapidated,metadata,one source,boolean,true = ticked / false = not ticked (not a denial),100.0,,Nhà Tốt only; missing for the other source
+road_width_word,metadata,one source,object,đường | hẻm | ngõ | kiệt,29.5,,Nhà Tốt only; missing for the other source
+location_id,metadata,one source,object,,53.8,,Nhà Tốt only; missing for the other source
+url,metadata,take as is,object,,100.0,100.0,"same definition, unit and labels in both clean tables"
+coord_raw_original,metadata,one source,object,"text 'lat,lon'",100.0,,Nhà Tốt only; missing for the other source
+coord_raw_status,metadata,one source,object,in_box | out_of_box | missing,100.0,,Nhà Tốt only; missing for the other source
+coord_raw_origin,metadata,one source,object,osm_object | site_point,100.0,,Nhà Tốt only; missing for the other source
+ward_new_status,metadata,new,text,,,,how ward_new_code was obtained or why it is missing: confirmed | new ward only | from text | corrected | ambiguous | conflict
+ward_old_code,metadata,new,text,,,,official code of the old ward in the list of 30/06/2025; missing unless exactly one unit is possible
+house_group_id,metadata,new,text,,100.0,100.0,"id of the estimated house group from entity resolution: listings judged likely to be the same house share it, every other listing has its own; not a verified house identity; for group splitting, never a feature"
+project_name,excluded,leave in the clean table,object,,2.0,,excluded in Phase 1; still reachable through record_id
+tick_planning_affected,excluded,leave in the clean table,boolean,true = ticked / false = not ticked (not a denial),100.0,,excluded in Phase 1; still reachable through record_id
+tick_land_not_converted,excluded,leave in the clean table,boolean,true = ticked / false = not ticked (not a denial),100.0,,excluded in Phase 1; still reachable through record_id
+tick_other_condition,excluded,leave in the clean table,boolean,true = ticked / false = not ticked (not a denial),100.0,,excluded in Phase 1; still reachable through record_id
+is_business_account,excluded,leave in the clean table,boolean,true / false,84.8,,excluded in Phase 1; still reachable through record_id
+site_region_id,excluded,leave in the clean table,Int64,,100.0,,excluded in Phase 1; still reachable through record_id
+site_area_id,excluded,leave in the clean table,Int64,,100.0,,excluded in Phase 1; still reachable through record_id
+site_ward_id,excluded,leave in the clean table,float64,,100.0,,excluded in Phase 1; still reachable through record_id
+site_street_id,excluded,leave in the clean table,object,,53.8,,excluded in Phase 1; still reachable through record_id
+tick_car_parking,excluded,leave in the clean table,boolean,true / false (false = not ticked),,100.0,excluded in Phase 1; still reachable through record_id
+is_main_street_raw,excluded,leave in the clean table,boolean,true / false / null,53.8,,excluded in Phase 1; still reachable through record_id

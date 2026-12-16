@@ -1,0 +1,10 @@
+source,ward_new_status,listings,pct
+alonhadat,ambiguous,69,7.77
+alonhadat,confirmed,674,75.9
+alonhadat,from text,4,0.45
+alonhadat,new ward only,141,15.88
+nhatot,ambiguous,2192,11.92
+nhatot,confirmed,15944,86.72
+nhatot,conflict,21,0.11
+nhatot,corrected,24,0.13
+nhatot,from text,204,1.11

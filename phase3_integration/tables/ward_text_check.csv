@@ -1,0 +1,10 @@
+relation of the fields,source,text,listings
+ambiguous,alonhadat,different,1
+ambiguous,alonhadat,same,1
+ambiguous,nhatot,same,25
+ambiguous,nhatot,different,14
+confirmed,alonhadat,same,9
+confirmed,nhatot,same,236
+confirmed,nhatot,different,10
+conflict,nhatot,different,1
+new ward only,alonhadat,same,8

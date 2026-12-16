@@ -1,0 +1,31 @@
+candidate,meaning,type_unit,origin_nhatot,origin_alonhadat,filled_pct_nhatot,filled_pct_alonhadat,distribution_nhatot,distribution_alonhadat,integration,to_settle_at_merge
+land_area_m2,land area,"number, m²",form field,form field,100.0,100.0,median 60 (Q1-Q3 40-82),median 85 (Q1-Q3 60-138),direct,none
+floor_area_m2,total floor area,"number, m²",form field + text,text only,44.0,4.4,median 120 (Q1-Q3 75-200),median 296 (Q1-Q3 132.5-709),harmonise first,almost empty in Alonhadat
+width_m,plot width,"number, m",form field + text,form field + text,87.1,92.6,median 4 (Q1-Q3 4-5),median 5 (Q1-Q3 4-7),direct,none
+length_m,plot length,"number, m",form field + text,form field + text,84.6,91.1,median 14 (Q1-Q3 10-18),median 18 (Q1-Q3 14-23),direct,none
+floors,ground + upper floors,number,form field + text,form field + text,90.9,98.8,median 3 (Q1-Q3 2-3),median 3 (Q1-Q3 2-4),direct,none
+bedrooms,bedrooms,number,"form field, capped at 'more than 10'","form field, no cap",98.7,97.7,median 3 (Q1-Q3 2-4),median 4 (Q1-Q3 3-5),harmonise first,"keep the cap flag: 11 is a lower bound in Nhà Tốt, an exact number in Alonhadat"
+toilets,toilets,number,"form field, capped at '7 or more', + text",text only,78.4,28.3,median 3 (Q1-Q3 2-4),median 4 (Q1-Q3 2-5),harmonise first,keep the cap flag; keep the origin (field / text)
+road_width_m,width of the road or alley in front,"number, m",text only,form field,29.5,99.7,median 6 (Q1-Q3 4-8),median 10 (Q1-Q3 5-20),harmonise first,different origin: keep an origin column; see decision D1
+dist_to_frontage_m,distance from an alley house to the street front,"number, m",text,text,6.1,3.0,median 30 (Q1-Q3 20-50),median 30 (Q1-Q3 20-50),direct,alley houses only
+house_type_std,house type,3 labels,form field (4 labels),form field (2 labels),100.0,100.0,Nhà hẻm 67.6%; Nhà mặt tiền 26.0%; Biệt thự/Nhà liền kề 6.4% (of filled),Nhà mặt tiền 54.1%; Nhà hẻm 45.9% (of filled),harmonise first,Alonhadat has no villa / terraced label; see decision D2
+legal_status,legal papers,labels,form field + text (5 labels),form field + text (3 labels),81.4,86.8,Đã có sổ 93.2%; Sổ chung / công chứng vi bằng 5.3%; Giấy tờ viết tay 0.7% (of filled),Đã có sổ 98.7%; Giấy tờ hợp lệ 1.2%; Sổ chung / công chứng vi bằng 0.1% (of filled),harmonise first,label 'Giấy tờ hợp lệ' exists only in Alonhadat; see decision D3
+direction,direction of the house,8 labels,form field + text,form field + text,27.9,15.1,Đông Nam 19.2%; Đông 13.2%; Nam 12.5% (of filled),Đông Nam 29.1%; Tây Bắc 20.1%; Tây Nam 15.7% (of filled),direct,none (same 8 labels)
+furnishing,furnishing,Full / Basic,form field + text,text only,50.8,12.0,Full 74.7%; Basic 25.3% (of filled),Full 95.3%; Basic 4.7% (of filled),harmonise first,text states almost only 'Full'; keep the origin
+condition,new / old,2 labels,tick (old) + text,text only,19.9,11.7,new 87.1%; old 12.9% (of filled),new 90.4%; old 9.6% (of filled),direct,missing = not stated
+plot_shape,plot shape,3 labels,"tick (nở hậu, tóp hậu) + text",text only,28.1,27.3,nở hậu 78.7%; vuông vức 19.6%; tóp hậu 1.7% (of filled),vuông vức 55.8%; nở hậu 44.2% (of filled),harmonise first,"Nhà Tốt has ticks only for the irregular shapes, so the shares of the labels are not comparable"
+car_access,a car reaches the house,true / false / missing,tick + text,text only,54.3,29.1,True 97.0%; False 3.0% (of filled),True 98.4%; False 1.6% (of filled),harmonise first,missing = not stated; coverage follows the tick
+wide_access,two cars pass / a truck enters,true / missing,text,text,6.5,6.6,True 100.0% (of filled),True 100.0% (of filled),direct,missing = not stated
+corner_or_two_fronts,corner or two frontages,true / missing,text,text,8.2,12.8,True 100.0% (of filled),True 100.0% (of filled),direct,missing = not stated
+alley_through,through alley,true / false / missing,text,text,11.7,7.8,True 95.4%; False 4.6% (of filled),True 98.6%; False 1.4% (of filled),direct,alley houses only
+car_parking_in_house,car parking inside,true / missing,text,text,7.5,6.2,True 100.0% (of filled),True 100.0% (of filled),direct,missing = not stated
+has_elevator,elevator,true / false / missing,text,text,3.9,8.1,True 91.5%; False 8.5% (of filled),True 95.8%; False 4.2% (of filled),direct,missing = not stated
+has_rooftop,rooftop terrace,true / missing,text only,tick + text,22.7,49.8,True 100.0% (of filled),True 100.0% (of filled),harmonise first,more than half of the Alonhadat values come from the tick alone; see decision D4
+has_mezzanine,mezzanine,true / missing,text,text,13.5,10.0,True 100.0% (of filled),True 100.0% (of filled),direct,missing = not stated
+completion_cert,completion certificate,true / false / missing,tick (false) + text,text only,26.3,24.0,True 95.1%; False 4.9% (of filled),True 100.0% (of filled),direct,false exists only in Nhà Tốt
+street_key,"street name, lower case",text,"form field, list or free text",address line,97.7,99.7,3660 distinct,406 distinct,harmonise first,"prefix, accents, Unicode, alley names; see the address issues"
+latitude_raw,map point,degrees,form field,-,99.9,,3944 distinct,-,one source only,no equivalent in Alonhadat
+longitude_raw,map point,degrees,form field,-,99.9,,3642 distinct,-,one source only,no equivalent in Alonhadat
+first_posted_at,first time on the site,date-time,site,-,82.7,,15140 distinct,-,one source only,not the same as posted_at
+last_refreshed_at,last push-up,date-time,site,-,100.0,,18315 distinct,-,one source only,not the same as posted_at
+posted_at,date shown on the listing,date,-,site,,100.0,-,22 distinct,one source only,first post or repost: unknown

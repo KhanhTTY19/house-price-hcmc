@@ -1,0 +1,10 @@
+attribute,true,false,missing,true_pct,false_pct,missing_pct
+completion_cert,3846,184,11414,24.9,1.19,73.91
+has_elevator,559,55,14830,3.62,0.36,96.02
+has_rooftop,3740,0,11704,24.22,0.0,75.78
+has_mezzanine,2022,0,13422,13.09,0.0,86.91
+car_parking_in_house,1171,0,14273,7.58,0.0,92.42
+car_access,8003,248,7193,51.82,1.61,46.57
+wide_access,1025,0,14419,6.64,0.0,93.36
+corner_or_two_fronts,1293,0,14151,8.37,0.0,91.63
+alley_through,1673,81,13690,10.83,0.52,88.64

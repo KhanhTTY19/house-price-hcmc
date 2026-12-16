@@ -1,0 +1,31 @@
+check,passed,value
+"join by record_id: same listings, order and prices as development.csv",True,15444
+"feature sets have 31, 35 and 39 different columns",True,"[31, 35, 39]"
+"columns are exactly the 32 candidates and the 7 new features (no target, id or metadata)",True,
+rows and order of the fold are kept,True,12355 / 3089
+no house group in both parts,True,
+exp(ln(price)) gives the price back (relative difference),True,1.8e-15
+"lightgbm: numbers unchanged, missing kept",True,
+"lightgbm: True = 1, False = 0, not stated = missing",True,
+lightgbm: categories come from the training part only and are the same in both parts; new ones are missing,True,new streets: 365 held-out listings
+lightgbm: trains and predicts with all 39 features,True,
+lightgbm: same prediction for a listing in another order and a smaller table,True,
+"xgboost: numbers unchanged, missing kept",True,
+"xgboost: True = 1, False = 0, not stated = missing",True,
+xgboost: categories come from the training part only and are the same in both parts; new ones are missing,True,new streets: 365 held-out listings
+xgboost: trains and predicts with all 39 features,True,
+xgboost: same prediction for a listing in another order and a smaller table,True,
+"catboost: numbers unchanged, missing kept",True,
+"catboost: True = 1, False = 0, not stated = missing",True,
+"catboost: missing category is 'not stated', all other names unchanged",True,
+catboost: trains and predicts with all 39 features,True,
+catboost: same prediction for a listing in another order and a smaller table,True,
+lightgbm: example True / False / not stated: each state gets its own value,True,
+xgboost: example True / False / not stated: each state gets its own value,True,
+catboost: example True / False / not stated: each state gets its own value,True,
+lightgbm: example True / not stated: each state gets its own value,True,
+xgboost: example True / not stated: each state gets its own value,True,
+catboost: example True / not stated: each state gets its own value,True,
+lightgbm: example new category: prediction works,True,treated as a missing category
+xgboost: example new category: prediction works,True,treated as a missing category
+catboost: example new category: prediction works,True,different from a missing category

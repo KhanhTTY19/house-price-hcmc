@@ -1,0 +1,90 @@
+column,source,category,origin,unit,meaning
+record_id,nhatot+alonhadat,metadata,derived,,"Listing id with the source prefix (nt: / al:), unique; the key back to the raw file."
+source,nhatot+alonhadat,metadata,derived,nhatot | alonhadat,Source of the listing.
+price_vnd,nhatot+alonhadat,target,structured+text,VND,Total asking price (VND): the target.
+price_src,nhatot+alonhadat,metadata,derived,,"How the price was read (field, unit from text, unit price x land area ...)."
+price_flag_site_invalid,nhatot,metadata,structured,true / false,Nhà Tốt: the site itself marks the price as not valid.
+price_original_vnd,nhatot,metadata,structured,VND,Nhà Tốt: an earlier price of the same listing. Derived from the target: never a feature.
+price_change_vnd,nhatot,metadata,structured,VND,Nhà Tốt: price change. Derived from the target: never a feature.
+price_text_check,nhatot+alonhadat,metadata,derived (text + price),,"Price stated in the text against price_vnd: match (<=5%), differs 5-50%, differs >50%, unit (~1000x), or no single text price (no_amount, no_total, ambiguous)."
+land_area_m2,nhatot+alonhadat,candidate,structured+text,m²,Land area.
+width_m,nhatot+alonhadat,candidate,structured+text,m,Width of the plot (frontage).
+length_m,nhatot+alonhadat,candidate,structured+text,m,Length (depth) of the plot.
+floors,nhatot+alonhadat,candidate,structured+text,count,"Floors = ground floor + upper floors; lửng, sân thượng, tum, hầm not counted."
+bedrooms,nhatot+alonhadat,candidate,structured+text,count,"Bedrooms. Nhà Tốt box 11 = 'more than 10': the exact text number replaces it when given, else 11 is kept with bedrooms_is_more_than_10."
+toilets,nhatot+alonhadat,candidate,structured+text,count,"Toilets / bathrooms. Nhà Tốt box 7 = '7 or more': the exact text number replaces it when given, else 7 is kept with toilets_is_7_or_more."
+house_type_std,nhatot+alonhadat,candidate,structured,Nhà hẻm | Nhà mặt tiền | Biệt thự/Nhà liền kề,Common house type.
+car_access,nhatot+alonhadat,candidate,structured+text,true / false / null,A car reaches the house. Null = not stated (NOT false).
+road_width_m,nhatot+alonhadat,candidate,structured+text,m,Width of the road or alley in front.
+legal_status,nhatot+alonhadat,candidate,structured+text,6 labels,"Legal papers. `Giấy tờ hợp lệ` (Alonhadat) is its own label, not merged into `Đã có sổ`."
+direction,nhatot+alonhadat,candidate,structured+text,8 directions,Direction the house faces.
+furnishing,nhatot+alonhadat,candidate,structured+text,Full | Basic,Furnishing.
+condition,nhatot+alonhadat,candidate,structured+text,new | old,House condition.
+corner_or_two_fronts,nhatot+alonhadat,candidate,text,true / false / null,Corner lot or two frontages. Null = not stated.
+has_elevator,nhatot+alonhadat,candidate,text,true / false / null,Elevator. Null = not stated.
+has_rooftop,nhatot+alonhadat,candidate,structured+text,true / false / null,Rooftop terrace. Null = not stated.
+has_mezzanine,nhatot+alonhadat,candidate,text,true / false / null,Mezzanine. Null = not stated.
+completion_cert,nhatot+alonhadat,candidate,structured+text,true / false / null,Hoàn công. Null = not stated.
+plot_shape,nhatot+alonhadat,candidate,structured+text,nở hậu | tóp hậu | vuông vức,"Plot shape: wider at the back (nở hậu), narrower at the back (tóp hậu) or regular (vuông vức)."
+floor_area_m2,nhatot+alonhadat,candidate,structured+text,m²,Total floor area (diện tích sử dụng / sàn).
+alley_through,nhatot+alonhadat,candidate,text,true / false / null,The alley in front goes through to other roads (true) or is a dead end (false). Alley houses only.
+dist_to_frontage_m,nhatot+alonhadat,candidate,text,m,"Distance from the house to the main street front, as stated. Alley houses only."
+wide_access,nhatot+alonhadat,candidate,text,true / null,The road / alley at the house lets two cars pass or a truck in.
+car_parking_in_house,nhatot+alonhadat,candidate,text,true / null,A car can be parked inside the house or on the plot (garage).
+land_area_src,nhatot+alonhadat,metadata,derived,,Origin of land_area_m2.
+width_length_src,nhatot+alonhadat,metadata,derived,,Origin of width_m / length_m.
+wl_conflict,nhatot+alonhadat,metadata,derived,A | B | C,"Class of a width x length vs area conflict (A, B, C), when there was one."
+floors_src,nhatot+alonhadat,metadata,derived,,Origin of floors.
+bedrooms_src,nhatot+alonhadat,metadata,derived,,Origin of bedrooms.
+bedrooms_is_more_than_10,nhatot+alonhadat,metadata,structured,true / false,"True: Nhà Tốt box 'more than 10', bedrooms = 11 is a lower bound."
+toilets_src,nhatot+alonhadat,metadata,derived,,Origin of toilets.
+toilets_is_7_or_more,nhatot+alonhadat,metadata,structured,true / false,"True: Nhà Tốt box '7 or more', toilets = 7 is a lower bound."
+house_type,nhatot+alonhadat,metadata,structured,,House type as labelled by the source.
+house_type_std_src,nhatot+alonhadat,metadata,derived,,Origin of house_type_std.
+car_access_src,nhatot+alonhadat,metadata,derived,,Origin of car_access.
+road_width_src,alonhadat,metadata,derived,,Origin of road_width_m (Alonhadat).
+legal_status_src,nhatot+alonhadat,metadata,derived,,Origin of legal_status.
+direction_src,nhatot+alonhadat,metadata,derived,,Origin of direction.
+furnishing_src,nhatot+alonhadat,metadata,derived,,Origin of furnishing.
+has_rooftop_src,alonhadat,metadata,derived,tick | text,Origin of has_rooftop (Alonhadat: tick / text).
+plot_shape_src,nhatot+alonhadat,metadata,derived,tick | text | tick+text,Origin of plot_shape.
+floor_area_src,nhatot+alonhadat,metadata,derived,field | text,Origin of floor_area_m2.
+province_old,nhatot+alonhadat,metadata,structured,,"Province before 1/7/2025, source string."
+district_old,nhatot+alonhadat,metadata,structured,,"District (old system), source string."
+ward_old,nhatot+alonhadat,metadata,structured,,"Ward (old system), source string."
+province_new,nhatot+alonhadat,metadata,structured,,"Province after 1/7/2025, source string."
+ward_new,nhatot+alonhadat,metadata,structured,,"Ward after 1/7/2025, source string."
+street,nhatot+alonhadat,metadata,structured,,"Street, source string."
+house_number,nhatot+alonhadat,metadata,structured,,"House number, source string."
+project_name,nhatot,excluded,structured,,Housing project named by the source (Nhà Tốt).
+street_key,nhatot+alonhadat,candidate,derived,,"Street name as each site writes it, lower case."
+first_posted_at,nhatot,candidate,structured,timestamp,Nhà Tốt: first time on the site. Not filled from any other date when empty.
+last_refreshed_at,nhatot,candidate,structured,timestamp,Nhà Tốt: last time the seller pushed the listing up.
+posted_at,alonhadat,candidate,structured,date,Alonhadat: date shown on the listing.
+title,nhatot+alonhadat,metadata,text,,Listing title. Kept for entity resolution.
+description,nhatot+alonhadat,metadata,text,,Listing description. Kept for entity resolution.
+scope_review,nhatot+alonhadat,metadata,derived,,"Doubt about the scope left by the cleaning (rental asset?, 10+ bedrooms ...)."
+n_identical_posts,nhatot+alonhadat,metadata,derived,count,Identical posts collapsed into this row inside the source.
+tick_car_alley,nhatot,metadata,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: car alley.
+tick_wider_at_back,nhatot,metadata,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: wider at the back.
+tick_narrower_at_back,nhatot,metadata,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: narrower at the back.
+tick_planning_affected,nhatot,excluded,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: affected by planning.
+tick_no_completion_cert,nhatot,metadata,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: no completion certificate.
+tick_dilapidated,nhatot,metadata,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: dilapidated house.
+tick_land_not_converted,nhatot,excluded,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: land not converted to residential.
+tick_other_condition,nhatot,excluded,structured,true = ticked / false = not ticked (not a denial),Nhà Tốt tick: other characteristics.
+is_business_account,nhatot,excluded,structured,true / false,Nhà Tốt: posted by a business (agent) account.
+road_width_word,nhatot,metadata,text,đường | hẻm | ngõ | kiệt,Nhà Tốt: the word (đường / hẻm …) the road width was read with.
+site_region_id,nhatot,excluded,structured,,Nhà Tốt internal province id.
+site_area_id,nhatot,excluded,structured,,Nhà Tốt internal district id.
+site_ward_id,nhatot,excluded,structured,,Nhà Tốt internal ward id.
+site_street_id,nhatot,excluded,structured,,Nhà Tốt internal street id.
+tick_car_parking,alonhadat,excluded,structured,true / false (false = not ticked),Alonhadat tick: car parking space.
+location_id,nhatot,metadata,structured,,Nhà Tốt map point id (osm:… or empty)
+url,nhatot+alonhadat,metadata,structured,,Page of the listing on the site (tracing only).
+latitude_raw,nhatot,candidate,structured,degrees,"Latitude of the listing's map point (Nhà Tốt), empty when missing or outside the boxes."
+longitude_raw,nhatot,candidate,structured,degrees,"Longitude of the listing's map point (Nhà Tốt), empty when missing or outside the boxes."
+coord_raw_original,nhatot,metadata,structured,"text 'lat,lon'","The listing point as the source wrote it (Nhà Tốt `location`, 7 decimals), unchanged."
+coord_raw_status,nhatot,metadata,derived,valid | missing | out_of_area | no_field,Result of the range check of the Nhà Tốt map point: in_box / out_of_box / missing.
+coord_raw_origin,nhatot,metadata,derived,osm_object | site_point,"Origin of the listing point: the site's location_id names an OpenStreetMap object, or not."
+is_main_street_raw,nhatot,excluded,structured,true / false / null,"Nhà Tốt flag 'on a main street', as given."

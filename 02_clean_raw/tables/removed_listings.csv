@@ -1,0 +1,15 @@
+reason,nhatot,alonhadat
+outside the study area (new TP.HCM),5401,1182
+out of scope: hotel / serviced-apartment building / boarding house,439,66
+land area cannot be determined (contradiction),155,18
+"land area cannot be determined (empty, nothing in text)",110,0
+out of scope: land sold with a house as a gift,96,16
+duplicate post,73,14
+out of scope: project advert (no single house and price),29,5
+out of scope: land only,13,16
+out of scope: mobile / prefab house,2,0
+out of scope: apartment,1,0
+out of scope: for rent,1,1
+"no price ('Thỏa thuận', or per m² not confirmed by the text)",0,4
+out of scope: business transfer,0,1
+total,6320,1323

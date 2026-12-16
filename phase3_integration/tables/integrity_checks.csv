@@ -1,0 +1,14 @@
+check,passed,value
+rows,True,19273
+rows per source,True,"{'nhatot': 18385, 'alonhadat': 888}"
+83 columns in the order of the schema,True,83
+record_id unique and equal to the clean tables,True,19273
+price_vnd present and positive,True,19273
+unchanged columns: every value and missing cell as in the clean table,True,124 source columns
+"unchanged columns: same type, so same unit",True,124 source columns
+"columns of one source are missing in the other, never False",True,ok
+road_width_m and has_rooftop unchanged,True,ok
+"origin filled exactly where the value is (road width, rooftop)",True,ok
+ward_new_code missing exactly for ambiguous and conflict,True,2282
+"one province spelling, no unmapped value",True,ok
+every listing has one house_group_id,True,18356

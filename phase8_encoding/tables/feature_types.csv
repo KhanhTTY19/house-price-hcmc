@@ -1,0 +1,40 @@
+feature,feature_set_part,type,origin,different_values,missing_pct,lightgbm,xgboost,catboost
+land_area_m2,Baseline,numerical,listing attribute,,0.0,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+width_m,Baseline,numerical,listing attribute,,12.7,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+length_m,Baseline,numerical,listing attribute,,15.1,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+floor_area_m2,Baseline,numerical,listing attribute,,57.8,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+floors,Baseline,numerical,listing attribute,,8.7,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+bedrooms,Baseline,numerical,listing attribute,,1.3,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+toilets,Baseline,numerical,listing attribute,,24.0,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+road_width_m,Baseline,numerical,listing attribute,,67.2,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+dist_to_frontage_m,Baseline,numerical,listing attribute,,94.0,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+estimated_floor_area_m2,Baseline,numerical,Phase 7,,8.7,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+house_type_std,Baseline,categorical,listing attribute,3,0.0,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+plot_shape,Baseline,categorical,listing attribute,3,72.2,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+legal_status,Baseline,categorical,listing attribute,6,18.3,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+direction,Baseline,categorical,listing attribute,8,72.7,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+furnishing,Baseline,categorical,listing attribute,2,51.2,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+condition,Baseline,categorical,listing attribute,2,80.4,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+district_old_ref,Baseline,categorical,listing attribute,37,0.0,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+ward_new_code,Baseline,categorical,listing attribute,150,11.9,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+street_key,Baseline,categorical,listing attribute,3069,3.0,category of the training part; missing and new = NaN,category of the training part; missing and new = NaN,text; missing = 'not stated'; new text is kept
+completion_cert,Baseline,boolean,listing attribute,2,73.9,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+has_elevator,Baseline,boolean,listing attribute,2,96.0,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+has_rooftop,Baseline,boolean,listing attribute,1,75.8,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+has_mezzanine,Baseline,boolean,listing attribute,1,86.9,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+car_parking_in_house,Baseline,boolean,listing attribute,1,92.4,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+car_access,Baseline,boolean,listing attribute,2,46.6,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+wide_access,Baseline,boolean,listing attribute,1,93.4,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+corner_or_two_fronts,Baseline,boolean,listing attribute,1,91.6,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+alley_through,Baseline,boolean,listing attribute,2,88.6,"True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN","True = 1, False = 0, not stated = NaN"
+first_posted_at,Baseline,datetime,listing attribute,,21.1,"days since 1970-01-01, missing = NaN","days since 1970-01-01, missing = NaN","days since 1970-01-01, missing = NaN"
+last_refreshed_at,Baseline,datetime,listing attribute,,4.7,"days since 1970-01-01, missing = NaN","days since 1970-01-01, missing = NaN","days since 1970-01-01, missing = NaN"
+posted_at,Baseline,datetime,listing attribute,,95.3,"days since 1970-01-01, missing = NaN","days since 1970-01-01, missing = NaN","days since 1970-01-01, missing = NaN"
+district_log_price_m2,Area-level Price Features,numerical,Phase 7,,0.0,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+ward_log_price_m2,Area-level Price Features,numerical,Phase 7,,11.9,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+street_log_price_m2,Area-level Price Features,numerical,Phase 7,,3.0,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+street_house_group_count,Area-level Price Features,numerical,Phase 7,,3.0,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+street_latitude,Geographic Features,numerical,Phase 7,,18.1,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+street_longitude,Geographic Features,numerical,Phase 7,,18.1,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+latitude_raw,Geographic Features,numerical,listing attribute,,4.7,"number, missing = NaN","number, missing = NaN","number, missing = NaN"
+longitude_raw,Geographic Features,numerical,listing attribute,,4.7,"number, missing = NaN","number, missing = NaN","number, missing = NaN"

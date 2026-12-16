@@ -1,0 +1,4 @@
+level,areas,listings,house_groups_min,house_groups_q1,house_groups_median,house_groups_q3,house_groups_max,areas_with_one_listing,areas_with_one_listing_pct,listings_in_these_areas_pct
+district,37,15444,2,18.0,279.0,526.0,1584,0,0.0,0.0
+ward,150,13612,1,12.8,56.5,130.8,489,9,6.0,0.1
+street,3069,14982,1,1.0,1.0,3.0,254,1612,52.5,10.8

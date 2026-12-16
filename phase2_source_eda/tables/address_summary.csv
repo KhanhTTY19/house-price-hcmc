@@ -1,0 +1,40 @@
+metric,nhatot,alonhadat
+province_new: filled (%),100.0,100.0
+province_new: distinct values,1,1.0
+province_old: filled (%),100.0,100.0
+province_old: distinct values,3,3.0
+district_old: filled (%),100.0,100.0
+district_old: distinct values,38,26.0
+ward_old: filled (%),99.93,100.0
+ward_old: distinct values,265,165.0
+ward_new: filled (%),99.99,100.0
+ward_new: distinct values,155,101.0
+street_key: filled (%),97.66,99.66
+street_key: distinct values,3660,406.0
+house_number: filled (%),11.75,3.27
+house_number: distinct values,1559,27.0
+"(district_old, ward_old): distinct pairs",415,249.0
+ward_old names used in more than one district,20,21.0
+listings with such a ward_old name,7693,388.0
+"ward_old with a note in brackets, e.g. '(Quận 9 cũ)'",1500,0.0
+ward_old has the same name as ward_new,4840,344.0
+"(district_old, ward_old) pair never seen in Nhà Tốt",,171.0
+  of which ward_old = ward_new (new ward name in the old-ward field),,160.0
+ward_new written with decomposed Unicode (not NFC),2232,0.0
+ward_new starting with 'Xã',1949,0.0
+"ward_new found in the other source, as written",13352,693.0
+"ward_new found in the other source, after NFC",15495,860.0
+"ward_new found in the other source, after NFC, without Phường / Xã",17223,888.0
+street_key starting with 'đường' (%),82.7,99.0
+street_key not NFC,17,1.0
+"street names without 'đường', NFC: distinct",3122,404.0
+street names also without accents: distinct,3017,403.0
+street_key used by one listing only,2108,235.0
+"street_key starts with an alley word (hẻm, ngõ …)",585,0.0
+"numbered street ('đường số 2', 'đường 12'…)",1804,58.0
+street_key found in more than one district,392,53.0
+listings on such a street_key,7649,267.0
+"street_key found in the other source, as written",8643,815.0
+"street_key found in the other source, NFC, without 'đường'",9474,823.0
+house_number with '/' (alley address),1045,9.0
+house_number = '0',14,0.0

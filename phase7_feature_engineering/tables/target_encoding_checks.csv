@@ -1,0 +1,6 @@
+outer_fold,training_listings,held_out_listings,no shared house group (outer and inner),reference houses recounted,own fold's prices have no effect,other folds' prices have an effect,missing only where the area name is missing,training listings with a street but no reference house,held-out listings with a street but no reference house
+1,12355,3089,True,True,True,True,True,1695,365
+2,12355,3089,True,True,not repeated,not repeated,True,1721,383
+3,12355,3089,True,True,not repeated,not repeated,True,1722,378
+4,12355,3089,True,True,not repeated,not repeated,True,1741,357
+5,12356,3088,True,True,not repeated,not repeated,True,1698,399

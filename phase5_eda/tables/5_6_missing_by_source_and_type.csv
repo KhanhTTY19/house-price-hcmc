@@ -1,0 +1,27 @@
+source,alonhadat,alonhadat,nhatot,nhatot,nhatot
+house_type_std,Alley house,Street-front house,Alley house,Street-front house,Villa / row house
+attribute,,,,,
+width_m,10.7,5.1,13.5,11.5,11.8
+length_m,12.3,6.3,15.7,14.7,14.0
+floors,1.5,1.0,7.8,12.4,9.6
+bedrooms,1.2,3.3,0.3,3.9,1.0
+toilets,58.0,82.7,19.2,28.0,22.0
+car_access,44.2,92.1,36.7,67.1,50.8
+road_width_m,0.3,0.5,69.2,73.4,73.5
+legal_status,9.5,16.5,15.9,26.0,17.0
+direction,85.6,85.0,74.1,69.4,61.7
+furnishing,81.9,93.4,51.2,48.0,35.6
+condition,85.3,91.6,78.0,84.4,83.1
+corner_or_two_fronts,89.9,84.8,92.7,90.1,90.5
+has_elevator,94.5,89.6,97.7,93.5,91.7
+has_rooftop,48.5,51.5,78.1,75.1,73.9
+has_mezzanine,87.1,93.1,86.4,87.0,89.4
+completion_cert,68.4,82.2,72.0,77.7,77.3
+plot_shape,70.6,74.4,69.0,77.9,82.1
+floor_area_m2,95.4,96.2,55.4,60.1,45.2
+alley_through,82.2,100.0,83.0,100.0,100.0
+dist_to_frontage_m,94.2,100.0,91.0,100.0,100.0
+wide_access,89.6,96.7,92.8,94.8,93.8
+car_parking_in_house,91.7,94.7,93.8,89.9,86.9
+street_key,0.9,0.5,0.8,9.2,2.6
+ward_new_code,7.7,6.3,11.9,13.3,9.1

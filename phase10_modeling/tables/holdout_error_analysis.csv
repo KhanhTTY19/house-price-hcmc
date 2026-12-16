@@ -1,0 +1,19 @@
+subject,group,listings,median_price_bn,MdAPE,MAPE,median_signed_error,predicted_too_high_pct
+all,all listings,3829,5.8,12.112,18.398,0.268,50.405
+price quartile,1 (lowest),958,2.7,15.224,24.951,7.271,65.344
+price quartile,2,968,4.8,9.53,14.171,2.284,56.612
+price quartile,3,975,6.95,9.897,14.247,-0.908,47.59
+price quartile,4 (highest),928,13.1,15.646,20.405,-9.119,31.466
+house type,alley house,2511,4.98,10.924,16.334,0.556,51.215
+house type,street-front house,1086,8.5,14.905,22.269,-1.452,47.79
+house type,villa / row house,232,7.65,13.031,22.623,2.04,53.879
+source,alonhadat,168,10.75,13.718,20.24,-4.102,45.833
+source,nhatot,3661,5.7,12.008,18.314,0.382,50.615
+reference houses on the street,0,427,5.55,16.542,27.841,1.118,51.288
+reference houses on the street,1,205,6.0,13.232,19.295,2.7,53.659
+reference houses on the street,2 or more,3063,5.9,11.348,16.757,0.08,50.114
+reference houses on the street,street not known,134,3.5,13.615,24.445,-0.381,49.254
+price marked not valid by the site,marked,39,4.0,11.999,54.483,10.237,76.923
+price marked not valid by the site,not marked,3790,5.8,12.12,18.027,0.094,50.132
+scope_review,marked,115,14.5,15.933,23.106,-4.585,41.739
+scope_review,not marked,3714,5.75,12.012,18.253,0.413,50.673

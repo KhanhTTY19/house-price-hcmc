@@ -1,0 +1,96 @@
+attribute,source,value,listings,pct_of_all,pct_of_filled
+house_type_std,nhatot,Nhà hẻm,12432,67.6,67.6
+house_type_std,nhatot,Nhà mặt tiền,4780,26.0,26.0
+house_type_std,nhatot,Biệt thự/Nhà liền kề,1173,6.4,6.4
+house_type_std,alonhadat,Nhà mặt tiền,480,54.1,54.1
+house_type_std,alonhadat,Nhà hẻm,408,45.9,45.9
+legal_status,nhatot,Đã có sổ,13952,75.9,93.2
+legal_status,nhatot,Sổ chung / công chứng vi bằng,787,4.3,5.3
+legal_status,nhatot,Giấy tờ viết tay,109,0.6,0.7
+legal_status,nhatot,Đang chờ sổ,105,0.6,0.7
+legal_status,nhatot,Không có sổ,21,0.1,0.1
+legal_status,nhatot,(missing),3411,18.6,
+legal_status,alonhadat,Đã có sổ,761,85.7,98.7
+legal_status,alonhadat,Giấy tờ hợp lệ,9,1.0,1.2
+legal_status,alonhadat,Sổ chung / công chứng vi bằng,1,0.1,0.1
+legal_status,alonhadat,(missing),117,13.2,
+direction,nhatot,Đông Nam,988,5.4,19.2
+direction,nhatot,Đông,677,3.7,13.2
+direction,nhatot,Nam,643,3.5,12.5
+direction,nhatot,Tây,597,3.2,11.6
+direction,nhatot,Tây Nam,579,3.1,11.3
+direction,nhatot,Đông Bắc,565,3.1,11.0
+direction,nhatot,Bắc,549,3.0,10.7
+direction,nhatot,Tây Bắc,539,2.9,10.5
+direction,nhatot,(missing),13248,72.1,
+direction,alonhadat,Đông Nam,39,4.4,29.1
+direction,alonhadat,Tây Bắc,27,3.0,20.1
+direction,alonhadat,Tây Nam,21,2.4,15.7
+direction,alonhadat,Đông Bắc,19,2.1,14.2
+direction,alonhadat,Tây,9,1.0,6.7
+direction,alonhadat,Nam,9,1.0,6.7
+direction,alonhadat,Bắc,5,0.6,3.7
+direction,alonhadat,Đông,5,0.6,3.7
+direction,alonhadat,(missing),754,84.9,
+furnishing,nhatot,Full,6974,37.9,74.7
+furnishing,nhatot,Basic,2366,12.9,25.3
+furnishing,nhatot,(missing),9045,49.2,
+furnishing,alonhadat,Full,102,11.5,95.3
+furnishing,alonhadat,Basic,5,0.6,4.7
+furnishing,alonhadat,(missing),781,88.0,
+condition,nhatot,new,3191,17.4,87.1
+condition,nhatot,old,472,2.6,12.9
+condition,nhatot,(missing),14722,80.1,
+condition,alonhadat,new,94,10.6,90.4
+condition,alonhadat,old,10,1.1,9.6
+condition,alonhadat,(missing),784,88.3,
+plot_shape,nhatot,nở hậu,4068,22.1,78.7
+plot_shape,nhatot,vuông vức,1013,5.5,19.6
+plot_shape,nhatot,tóp hậu,88,0.5,1.7
+plot_shape,nhatot,(missing),13216,71.9,
+plot_shape,alonhadat,vuông vức,135,15.2,55.8
+plot_shape,alonhadat,nở hậu,107,12.0,44.2
+plot_shape,alonhadat,(missing),646,72.7,
+car_access,nhatot,True,9679,52.6,97.0
+car_access,nhatot,False,299,1.6,3.0
+car_access,nhatot,(missing),8407,45.7,
+car_access,alonhadat,True,254,28.6,98.4
+car_access,alonhadat,False,4,0.5,1.6
+car_access,alonhadat,(missing),630,70.9,
+wide_access,nhatot,True,1196,6.5,100.0
+wide_access,nhatot,(missing),17189,93.5,
+wide_access,alonhadat,True,59,6.6,100.0
+wide_access,alonhadat,(missing),829,93.4,
+corner_or_two_fronts,nhatot,True,1512,8.2,100.0
+corner_or_two_fronts,nhatot,(missing),16873,91.8,
+corner_or_two_fronts,alonhadat,True,114,12.8,100.0
+corner_or_two_fronts,alonhadat,(missing),774,87.2,
+alley_through,nhatot,True,2045,11.1,95.4
+alley_through,nhatot,False,99,0.5,4.6
+alley_through,nhatot,(missing),16241,88.3,
+alley_through,alonhadat,True,68,7.7,98.6
+alley_through,alonhadat,False,1,0.1,1.4
+alley_through,alonhadat,(missing),819,92.2,
+car_parking_in_house,nhatot,True,1381,7.5,100.0
+car_parking_in_house,nhatot,(missing),17004,92.5,
+car_parking_in_house,alonhadat,True,55,6.2,100.0
+car_parking_in_house,alonhadat,(missing),833,93.8,
+has_elevator,nhatot,True,657,3.6,91.5
+has_elevator,nhatot,False,61,0.3,8.5
+has_elevator,nhatot,(missing),17667,96.1,
+has_elevator,alonhadat,True,69,7.8,95.8
+has_elevator,alonhadat,False,3,0.3,4.2
+has_elevator,alonhadat,(missing),816,91.9,
+has_rooftop,nhatot,True,4173,22.7,100.0
+has_rooftop,nhatot,(missing),14212,77.3,
+has_rooftop,alonhadat,True,442,49.8,100.0
+has_rooftop,alonhadat,(missing),446,50.2,
+has_mezzanine,nhatot,True,2475,13.5,100.0
+has_mezzanine,nhatot,(missing),15910,86.5,
+has_mezzanine,alonhadat,True,89,10.0,100.0
+has_mezzanine,alonhadat,(missing),799,90.0,
+completion_cert,nhatot,True,4605,25.0,95.1
+completion_cert,nhatot,False,235,1.3,4.9
+completion_cert,nhatot,(missing),13545,73.7,
+completion_cert,alonhadat,True,213,24.0,100.0
+completion_cert,alonhadat,(missing),675,76.0,

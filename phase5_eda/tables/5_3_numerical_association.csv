@@ -1,0 +1,10 @@
+attribute,valid,rho_total_price,rho_price_per_m2,rho_ratio_to_district
+land_area_m2,15444,0.514,-0.311,-0.051
+width_m,13490,0.333,-0.19,-0.009
+length_m,13117,0.479,-0.237,-0.024
+floor_area_m2,6517,0.733,0.111,0.283
+floors,14097,0.478,0.508,0.44
+bedrooms,15237,0.596,0.267,0.286
+toilets,11742,0.662,0.394,0.38
+road_width_m,5058,0.546,0.137,0.343
+dist_to_frontage_m,919,-0.041,-0.127,-0.03

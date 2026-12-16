@@ -1,0 +1,14 @@
+# raw listings and every table with listing texts: written by private persons, never published
+/01_raw_data/nhatot/
+/01_raw_data/alonhadat/
+out/
+
+# state of the crawlers
+/.runtime/
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+catboost_info/

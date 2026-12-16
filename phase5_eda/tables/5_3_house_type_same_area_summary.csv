@@ -1,0 +1,7 @@
+level,pair,areas,house_groups_first,house_groups_second,median_difference_m2,median_difference_pct,q1_pct,q3_pct,areas_first_higher_pct
+district,Street-front house vs Alley house,30,4050.0,9760.0,32.4,37.7,25.8,56.7,93.3
+district,Street-front house vs Villa / row house,26,3934.0,908.0,-0.1,-0.0,-6.9,23.5,50.0
+district,Villa / row house vs Alley house,26,908.0,9486.0,20.2,25.1,13.3,46.8,88.5
+street,Street-front house vs Alley house,115,1027.0,4060.0,27.5,24.7,7.5,51.8,85.2
+street,Street-front house vs Villa / row house,20,222.0,160.0,17.5,22.9,-2.5,35.7,65.0
+street,Villa / row house vs Alley house,21,172.0,1432.0,-0.3,-0.3,-10.3,4.5,47.6

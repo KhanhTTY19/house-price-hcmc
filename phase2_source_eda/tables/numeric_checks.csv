@@ -1,0 +1,33 @@
+source,check,listings,of_listings_with_data,pct
+nhatot,"land area > 1,000 m²",35,18385,0.19
+nhatot,land area < 15 m²,259,18385,1.41
+nhatot,width x length differs from land area by > 10 %,1919,15537,12.35
+nhatot,width x length differs from land area by > 50 %,57,15537,0.37
+nhatot,width > length,349,15537,2.25
+nhatot,floor area < land area,264,8083,3.27
+nhatot,floor area = land area,833,8083,10.31
+nhatot,floors >= 8,28,16710,0.17
+nhatot,bedrooms >= 11 (incl. capped),248,18138,1.37
+nhatot,bedrooms = lower bound only (form cap 'more than 10'),224,18138,1.23
+nhatot,bedrooms > 20,3,18138,0.02
+nhatot,toilets = lower bound only (form cap '7 or more'),352,14409,2.44
+nhatot,"alley house, road width > 12 m",64,3860,1.66
+nhatot,"street-front house, road width < 4 m",36,1253,2.87
+nhatot,"alley house, distance to frontage > 300 m",6,1126,0.53
+nhatot,"same ward, street, area, width, length, floors and bedrooms as another listing",1361,14107,9.65
+alonhadat,"land area > 1,000 m²",12,888,1.35
+alonhadat,land area < 15 m²,2,888,0.23
+alonhadat,width x length differs from land area by > 10 %,139,807,17.22
+alonhadat,width x length differs from land area by > 50 %,5,807,0.62
+alonhadat,width > length,12,807,1.49
+alonhadat,floor area < land area,0,39,0.0
+alonhadat,floor area = land area,1,39,2.56
+alonhadat,floors >= 8,17,877,1.94
+alonhadat,bedrooms >= 11 (incl. capped),56,868,6.45
+alonhadat,bedrooms = lower bound only (form cap 'more than 10'),0,868,0.0
+alonhadat,bedrooms > 20,21,868,2.42
+alonhadat,toilets = lower bound only (form cap '7 or more'),0,251,0.0
+alonhadat,"alley house, road width > 12 m",4,407,0.98
+alonhadat,"street-front house, road width < 4 m",1,478,0.21
+alonhadat,"alley house, distance to frontage > 300 m",0,27,0.0
+alonhadat,"same ward, street, area, width, length, floors and bedrooms as another listing",24,777,3.09

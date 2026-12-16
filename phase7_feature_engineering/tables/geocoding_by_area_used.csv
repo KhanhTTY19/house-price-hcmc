@@ -1,0 +1,6 @@
+geocode_area,matched,no street name,no usable ward,street in several possible areas,street name not on the map,street not in this ward on the map,all
+address conflict,0,0,15,0,0,0,15
+new ward only,76,2,0,24,2,6,110
+old ward,12479,406,0,0,912,1186,14983
+old ward changed before 30/06/2025,95,54,0,154,23,10,336
+all,12650,462,15,178,937,1202,15444

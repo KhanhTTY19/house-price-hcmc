@@ -1,0 +1,11 @@
+check,passed,value
+"rows: Development 15,444, Test 3,829, together 19,273",True,15444 + 3829 = 19273
+"83 columns, same names and order in both files",True,83 / 83
+record_id: none duplicated,True,0
+record_id: none lost or added,True,0
+record_id: none in both sets,True,0
+house_group_id: none in both sets,True,0
+union by record_id equals the integrated table: every value and missing cell,True,1580386 cells
+column types as in the integrated table,True,"{'development': [], 'test': []}"
+split_assignment.csv agrees with the two files,True,"{'development': 15444, 'test': 3829}"
+integrated.csv unchanged (SHA-256),True,bee0547c98553f2e01db7eb8ceef700d9700c803f8151fbb604fc250fdad4156

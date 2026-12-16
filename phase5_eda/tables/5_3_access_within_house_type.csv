@@ -1,0 +1,19 @@
+attribute,house_type,valid_or_true,rho,association_strength,ratio_to_district_true,ratio_to_district_false_or_not_stated
+road_width_m,Alley house,3410,0.175,0.03,,
+dist_to_frontage_m,Alley house,919,-0.03,0.001,,
+car_access,Alley house,6269,,0.013,0.956,0.887
+wide_access,Alley house,759,,0.003,0.981,0.925
+alley_through,Alley house,1673,,0.002,0.956,0.923
+corner_or_two_fronts,Alley house,768,,0.0,0.949,0.926
+road_width_m,Street-front house,1399,0.385,0.148,,
+dist_to_frontage_m,Street-front house,0,,,,
+car_access,Street-front house,1272,,0.014,1.142,1.256
+wide_access,Street-front house,208,,0.004,1.059,1.235
+alley_through,Street-front house,0,,,,1.229
+corner_or_two_fronts,Street-front house,436,,0.004,1.284,1.22
+road_width_m,Villa / row house,249,0.3,0.09,,
+dist_to_frontage_m,Villa / row house,0,,,,
+car_access,Villa / row house,462,,0.028,1.151,1.308
+wide_access,Villa / row house,58,,0.0,1.197,1.215
+alley_through,Villa / row house,0,,,,1.215
+corner_or_two_fronts,Villa / row house,89,,0.011,1.371,1.2

@@ -1,0 +1,22 @@
+house_type_std,road_width_class,listings,median_price_m2_million,ratio_to_district
+Alley house,<=3,580,113.64,0.9
+Alley house,3-4,788,108.17,0.94
+Alley house,4-6,1218,101.42,0.99
+Alley house,6-8,580,104.06,1.06
+Alley house,8-12,188,116.37,1.13
+Alley house,12-20,25,107.55,1.05
+Alley house,>20,31,98.89,0.74
+Street-front house,<=3,23,98.0,1.02
+Street-front house,3-4,61,63.73,1.04
+Street-front house,4-6,261,65.91,1.02
+Street-front house,6-8,256,88.28,1.14
+Street-front house,8-12,354,122.65,1.3
+Street-front house,12-20,297,164.0,1.41
+Street-front house,>20,147,192.19,1.56
+Villa / row house,<=3,12,117.54,1.11
+Villa / row house,3-4,16,92.26,0.89
+Villa / row house,4-6,50,100.0,0.98
+Villa / row house,6-8,56,97.27,1.23
+Villa / row house,8-12,78,108.67,1.24
+Villa / row house,12-20,31,83.33,1.46
+Villa / row house,>20,6,143.52,1.47

@@ -1,0 +1,239 @@
+level,pair,area,house_groups_first,house_groups_second,median_m2_first,median_m2_second,difference_m2,difference_pct
+street,Street-front house vs Alley house,Huyện Bình Chánh | quốc lộ 50,9.0,32.0,89.41,43.65,45.76,104.83
+street,Street-front house vs Alley house,Huyện Củ Chi | nguyễn thị lắng,7.0,10.0,7.69,8.15,-0.46,-5.63
+street,Street-front house vs Alley house,Huyện Hóc Môn | nguyễn văn bứa,5.0,21.0,51.31,12.15,39.16,322.22
+street,Street-front house vs Alley house,Huyện Hóc Môn | phan văn hớn,12.0,23.0,66.6,39.42,27.18,68.95
+street,Street-front house vs Alley house,Huyện Nhà Bè | huỳnh tấn phát,29.0,207.0,103.28,67.17,36.11,53.75
+street,Street-front house vs Alley house,Huyện Nhà Bè | lê văn lương,11.0,45.0,74.79,55.36,19.43,35.1
+street,Street-front house vs Alley house,Huyện Nhà Bè | nguyễn bình,8.0,18.0,71.5,60.83,10.66,17.53
+street,Street-front house vs Alley house,Huyện Nhà Bè | đào tông nguyên,8.0,15.0,103.64,113.58,-9.95,-8.76
+street,Street-front house vs Alley house,Quận 1 | trần hưng đạo,10.0,24.0,525.0,211.11,313.89,148.68
+street,Street-front house vs Alley house,Quận 1 | trần quang khải,6.0,14.0,366.56,179.33,187.24,104.41
+street,Street-front house vs Alley house,Quận 10 | 3 tháng 2,13.0,24.0,276.19,203.67,72.52,35.61
+street,Street-front house vs Alley house,Quận 10 | lê hồng phong,5.0,11.0,260.33,247.73,12.6,5.09
+street,Street-front house vs Alley house,Quận 10 | lý thường kiệt,7.0,7.0,439.39,226.95,212.44,93.6
+street,Street-front house vs Alley house,Quận 11 | hàn hải nguyên,6.0,9.0,218.83,175.45,43.37,24.72
+street,Street-front house vs Alley house,Quận 11 | lạc long quân,10.0,60.0,165.71,155.28,10.43,6.72
+street,Street-front house vs Alley house,Quận 12 | hà huy giáp,17.0,30.0,71.88,70.92,0.96,1.35
+street,Street-front house vs Alley house,Quận 12 | lê thị riêng,6.0,14.0,68.9,98.21,-29.31,-29.85
+street,Street-front house vs Alley house,Quận 12 | lê văn khương,7.0,84.0,82.5,60.24,22.26,36.96
+street,Street-front house vs Alley house,Quận 12 | nguyễn văn quá,11.0,62.0,99.89,71.95,27.94,38.83
+street,Street-front house vs Alley house,Quận 12 | nguyễn ảnh thủ,8.0,43.0,90.28,73.53,16.75,22.79
+street,Street-front house vs Alley house,Quận 12 | thạnh xuân 25,7.0,15.0,101.56,90.62,10.94,12.07
+street,Street-front house vs Alley house,Quận 12 | trường chinh,6.0,18.0,90.38,77.13,13.24,17.17
+street,Street-front house vs Alley house,Quận 3 | lê văn sỹ,10.0,43.0,215.61,200.0,15.61,7.81
+street,Street-front house vs Alley house,Quận 3 | nam kỳ khởi nghĩa,5.0,9.0,447.37,239.29,208.08,86.96
+street,Street-front house vs Alley house,Quận 3 | võ văn tần,7.0,6.0,485.44,217.8,267.63,122.88
+street,Street-front house vs Alley house,Quận 4 | tôn thất thuyết,5.0,20.0,150.0,115.45,34.55,29.92
+street,Street-front house vs Alley house,Quận 4 | đoàn văn bơ,7.0,35.0,152.88,128.38,24.5,19.08
+street,Street-front house vs Alley house,Quận 5 | nguyễn trãi,6.0,7.0,227.69,232.0,-4.31,-1.86
+street,Street-front house vs Alley house,Quận 6 | bà hom,7.0,33.0,136.99,108.09,28.9,26.74
+street,Street-front house vs Alley house,Quận 6 | hậu giang,6.0,37.0,237.85,133.33,104.52,78.39
+street,Street-front house vs Alley house,Quận 6 | nguyễn văn luông,5.0,21.0,128.71,135.9,-7.18,-5.29
+street,Street-front house vs Alley house,Quận 6 | phạm văn chí,5.0,15.0,145.54,114.62,30.92,26.98
+street,Street-front house vs Alley house,Quận 7 | hoàng quốc việt,7.0,5.0,180.0,201.61,-21.61,-10.72
+street,Street-front house vs Alley house,Quận 7 | huỳnh tấn phát,27.0,178.0,123.44,100.0,23.44,23.44
+street,Street-front house vs Alley house,Quận 7 | lê văn lương,6.0,27.0,134.36,96.67,37.69,38.99
+street,Street-front house vs Alley house,Quận 7 | nguyễn thị thập,6.0,26.0,229.14,86.9,142.24,163.67
+street,Street-front house vs Alley house,Quận 7 | trần xuân soạn,6.0,61.0,142.96,123.75,19.21,15.52
+street,Street-front house vs Alley house,Quận 8 | an dương vương,8.0,13.0,115.0,105.56,9.44,8.95
+street,Street-front house vs Alley house,Quận 8 | bông sao,6.0,14.0,183.28,108.42,74.86,69.04
+street,Street-front house vs Alley house,Quận 8 | bùi minh trực,7.0,19.0,123.61,105.56,18.06,17.11
+street,Street-front house vs Alley house,Quận 8 | cao lỗ,16.0,7.0,195.32,117.86,77.46,65.73
+street,Street-front house vs Alley house,Quận 8 | dương bá trạc,11.0,71.0,185.42,126.19,59.23,46.93
+street,Street-front house vs Alley house,Quận 8 | hưng phú,15.0,34.0,181.82,135.16,46.66,34.52
+street,Street-front house vs Alley house,Quận 8 | phạm hùng,16.0,18.0,176.82,83.37,93.45,112.08
+street,Street-front house vs Alley house,Quận 8 | phạm thế hiển,20.0,95.0,87.64,102.11,-14.46,-14.16
+street,Street-front house vs Alley house,Quận 8 | tám danh,7.0,29.0,150.98,108.66,42.32,38.94
+street,Street-front house vs Alley house,Quận 8 | tạ quang bửu,23.0,24.0,198.72,96.17,102.55,106.64
+street,Street-front house vs Alley house,Quận 8 | âu dương lân,5.0,72.0,194.03,140.42,53.61,38.18
+street,Street-front house vs Alley house,Quận Bình Thạnh | bùi đình túy,5.0,31.0,234.66,146.55,88.11,60.12
+street,Street-front house vs Alley house,Quận Bình Thạnh | hoàng hoa thám,5.0,46.0,139.0,140.62,-1.62,-1.16
+street,Street-front house vs Alley house,Quận Bình Thạnh | lê quang định,7.0,46.0,174.31,125.53,48.78,38.86
+street,Street-front house vs Alley house,Quận Bình Thạnh | nguyễn văn đậu,12.0,56.0,148.74,145.16,3.59,2.47
+street,Street-front house vs Alley house,Quận Bình Thạnh | phan văn trị,7.0,41.0,173.02,140.0,33.02,23.58
+street,Street-front house vs Alley house,Quận Bình Thạnh | xô viết nghệ tĩnh,10.0,42.0,164.46,138.57,25.89,18.68
+street,Street-front house vs Alley house,Quận Bình Tân | 27436 | số 5,8.0,7.0,109.01,93.25,15.75,16.89
+street,Street-front house vs Alley house,Quận Bình Tân | 27436 | số 8,5.0,10.0,92.28,76.73,15.55,20.27
+street,Street-front house vs Alley house,Quận Bình Tân | an dương vương,9.0,16.0,106.76,103.57,3.19,3.08
+street,Street-front house vs Alley house,Quận Bình Tân | bình trị đông,5.0,26.0,75.0,90.0,-15.0,-16.67
+street,Street-front house vs Alley house,Quận Bình Tân | bùi tư toàn,5.0,16.0,96.67,101.19,-4.52,-4.47
+street,Street-front house vs Alley house,Quận Bình Tân | gò xoài,11.0,39.0,101.92,96.15,5.77,6.0
+street,Street-front house vs Alley house,Quận Bình Tân | hương lộ 2,12.0,104.0,79.87,95.67,-15.8,-16.52
+street,Street-front house vs Alley house,Quận Bình Tân | kinh dương vương,8.0,24.0,116.98,89.5,27.47,30.7
+street,Street-front house vs Alley house,Quận Bình Tân | kênh nước đen,6.0,8.0,113.03,93.04,19.99,21.49
+street,Street-front house vs Alley house,Quận Bình Tân | liên khu 4-5,7.0,21.0,68.27,85.0,-16.73,-19.68
+street,Street-front house vs Alley house,Quận Bình Tân | lê văn quới,22.0,116.0,100.0,99.03,0.97,0.98
+street,Street-front house vs Alley house,Quận Bình Tân | lê đình cẩn,8.0,35.0,73.67,81.25,-7.58,-9.33
+street,Street-front house vs Alley house,Quận Bình Tân | mã lò,8.0,45.0,87.42,86.98,0.44,0.5
+street,Street-front house vs Alley house,Quận Bình Tân | tên lửa,22.0,19.0,134.81,93.75,41.06,43.79
+street,Street-front house vs Alley house,Quận Bình Tân | tỉnh lộ 10,11.0,73.0,95.0,81.67,13.33,16.33
+street,Street-front house vs Alley house,Quận Gò Vấp | dương quảng hàm,10.0,44.0,176.79,139.87,36.91,26.39
+street,Street-front house vs Alley house,Quận Gò Vấp | lê văn thọ,5.0,52.0,151.72,117.84,33.88,28.75
+street,Street-front house vs Alley house,Quận Gò Vấp | lê đức thọ,9.0,109.0,118.75,117.31,1.44,1.23
+street,Street-front house vs Alley house,Quận Gò Vấp | nguyễn duy cung,5.0,14.0,100.0,109.28,-9.28,-8.49
+street,Street-front house vs Alley house,Quận Gò Vấp | nguyễn văn công,7.0,26.0,155.0,118.75,36.25,30.53
+street,Street-front house vs Alley house,Quận Gò Vấp | nguyễn văn khối,7.0,45.0,133.93,108.89,25.04,23.0
+street,Street-front house vs Alley house,Quận Gò Vấp | nguyễn văn lượng,5.0,47.0,141.71,124.51,17.2,13.82
+street,Street-front house vs Alley house,Quận Gò Vấp | phan huy ích,8.0,73.0,159.49,105.0,54.49,51.89
+street,Street-front house vs Alley house,Quận Gò Vấp | phan văn trị,6.0,29.0,214.77,123.5,91.27,73.9
+street,Street-front house vs Alley house,Quận Gò Vấp | phạm văn chiêu,11.0,91.0,128.14,110.0,18.14,16.5
+street,Street-front house vs Alley house,Quận Gò Vấp | quang trung,10.0,219.0,167.65,112.5,55.15,49.02
+street,Street-front house vs Alley house,Quận Gò Vấp | thống nhất,7.0,64.0,127.45,127.58,-0.13,-0.1
+street,Street-front house vs Alley house,Quận Phú Nhuận | huỳnh văn bánh,12.0,52.0,225.88,186.3,39.58,21.24
+street,Street-front house vs Alley house,Quận Phú Nhuận | lê văn sỹ,11.0,7.0,266.93,187.5,79.43,42.36
+street,Street-front house vs Alley house,Quận Phú Nhuận | phan xích long,7.0,26.0,180.95,169.0,11.95,7.07
+street,Street-front house vs Alley house,Quận Phú Nhuận | phan đăng lưu,5.0,11.0,375.0,164.06,210.94,128.57
+street,Street-front house vs Alley house,Quận Tân Bình | cộng hòa,10.0,6.0,235.1,200.46,34.64,17.28
+street,Street-front house vs Alley house,Quận Tân Bình | hoàng hoa thám,11.0,6.0,213.77,172.5,41.27,23.92
+street,Street-front house vs Alley house,Quận Tân Bình | lý thường kiệt,6.0,15.0,240.31,145.62,94.69,65.02
+street,Street-front house vs Alley house,Quận Tân Bình | nguyễn thái bình,6.0,7.0,283.26,154.26,129.0,83.63
+street,Street-front house vs Alley house,Quận Tân Bình | ni sư huỳnh liên,5.0,26.0,178.33,123.24,55.09,44.7
+street,Street-front house vs Alley house,Quận Tân Bình | phan huy ích,7.0,35.0,124.37,116.07,8.3,7.15
+street,Street-front house vs Alley house,Quận Tân Bình | phạm văn hai,8.0,11.0,214.48,187.5,26.98,14.39
+street,Street-front house vs Alley house,Quận Tân Bình | âu cơ,8.0,52.0,127.21,141.28,-14.07,-9.96
+street,Street-front house vs Alley house,Quận Tân Phú | dương văn dương,5.0,10.0,148.44,117.3,31.14,26.55
+street,Street-front house vs Alley house,Quận Tân Phú | gò dầu,5.0,42.0,176.67,107.95,68.71,63.65
+street,Street-front house vs Alley house,Quận Tân Phú | lê thúc hoạch,5.0,17.0,115.62,93.18,22.44,24.09
+street,Street-front house vs Alley house,Quận Tân Phú | lê trọng tấn,11.0,36.0,119.88,95.69,24.19,25.27
+street,Street-front house vs Alley house,Quận Tân Phú | lũy bán bích,9.0,29.0,133.33,95.0,38.33,40.35
+street,Street-front house vs Alley house,Quận Tân Phú | nguyễn sơn,8.0,23.0,167.04,108.33,58.7,54.19
+street,Street-front house vs Alley house,Quận Tân Phú | trịnh đình trọng,5.0,15.0,112.75,121.92,-9.17,-7.52
+street,Street-front house vs Alley house,Quận Tân Phú | tân hương,10.0,23.0,145.83,93.18,52.65,56.5
+street,Street-front house vs Alley house,Quận Tân Phú | tân kỳ tân quý,9.0,21.0,128.21,97.14,31.06,31.98
+street,Street-front house vs Alley house,Quận Tân Phú | tân sơn nhì,10.0,26.0,219.44,95.45,124.0,129.91
+street,Street-front house vs Alley house,Quận Tân Phú | tây thạnh,6.0,16.0,115.29,103.0,12.29,11.93
+street,Street-front house vs Alley house,Quận Tân Phú | tô hiệu,9.0,28.0,146.15,118.2,27.95,23.65
+street,Street-front house vs Alley house,Quận Tân Phú | vườn lài,14.0,17.0,186.64,115.87,70.77,61.08
+street,Street-front house vs Alley house,Thành phố Thủ Dầu Một | lê hồng phong,9.0,11.0,43.81,37.78,6.03,15.97
+street,Street-front house vs Alley house,Thành phố Thủ Đức | hiệp bình,7.0,13.0,170.54,98.44,72.11,73.25
+street,Street-front house vs Alley house,Thành phố Thủ Đức | kha vạn cân,6.0,16.0,120.14,96.38,23.76,24.65
+street,Street-front house vs Alley house,Thành phố Thủ Đức | lã xuân oai,8.0,16.0,98.66,75.2,23.46,31.2
+street,Street-front house vs Alley house,Thành phố Thủ Đức | lê văn việt,9.0,10.0,92.74,59.13,33.61,56.85
+street,Street-front house vs Alley house,Thành phố Thủ Đức | nguyễn duy trinh,11.0,40.0,90.0,89.8,0.2,0.22
+street,Street-front house vs Alley house,Thành phố Thủ Đức | phạm văn đồng,7.0,11.0,135.71,94.83,40.89,43.12
+street,Street-front house vs Alley house,Thành phố Thủ Đức | quốc lộ 13,19.0,29.0,142.31,93.75,48.56,51.79
+street,Street-front house vs Alley house,Thành phố Thủ Đức | đỗ xuân hợp,9.0,18.0,142.0,73.07,68.93,94.33
+street,Villa / row house vs Alley house,Huyện Nhà Bè | huỳnh tấn phát,23.0,207.0,67.19,67.17,0.02,0.02
+street,Villa / row house vs Alley house,Huyện Nhà Bè | lê văn lương,9.0,45.0,57.25,55.36,1.89,3.42
+street,Villa / row house vs Alley house,Huyện Nhà Bè | đào tông nguyên,5.0,15.0,76.72,113.58,-36.86,-32.45
+street,Villa / row house vs Alley house,Quận 12 | hà huy giáp,5.0,30.0,78.95,70.92,8.03,11.32
+street,Villa / row house vs Alley house,Quận 12 | lê thị riêng,5.0,14.0,100.0,98.21,1.79,1.82
+street,Villa / row house vs Alley house,Quận 12 | thạnh xuân 25,5.0,15.0,95.44,90.62,4.82,5.31
+street,Villa / row house vs Alley house,Quận 7 | huỳnh tấn phát,7.0,178.0,93.33,100.0,-6.67,-6.67
+street,Villa / row house vs Alley house,Quận 8 | âu dương lân,5.0,72.0,135.83,140.42,-4.59,-3.27
+street,Villa / row house vs Alley house,Quận Bình Thạnh | bình lợi,12.0,6.0,128.58,143.33,-14.75,-10.29
+street,Villa / row house vs Alley house,Quận Bình Thạnh | đặng thùy trâm,13.0,13.0,154.58,155.56,-0.97,-0.62
+street,Villa / row house vs Alley house,Quận Bình Tân | hương lộ 2,6.0,104.0,95.37,95.67,-0.3,-0.31
+street,Villa / row house vs Alley house,Quận Gò Vấp | lê văn thọ,6.0,52.0,95.57,117.84,-22.27,-18.9
+street,Villa / row house vs Alley house,Quận Gò Vấp | lê đức thọ,5.0,109.0,101.3,117.31,-16.01,-13.65
+street,Villa / row house vs Alley house,Quận Gò Vấp | nguyễn oanh,6.0,27.0,120.85,143.2,-22.35,-15.61
+street,Villa / row house vs Alley house,Quận Gò Vấp | phan huy ích,10.0,73.0,115.81,105.0,10.81,10.3
+street,Villa / row house vs Alley house,Quận Gò Vấp | phan văn trị,9.0,29.0,220.0,123.5,96.5,78.14
+street,Villa / row house vs Alley house,Quận Gò Vấp | phạm văn chiêu,6.0,91.0,99.79,110.0,-10.21,-9.28
+street,Villa / row house vs Alley house,Quận Gò Vấp | quang trung,12.0,219.0,126.77,112.5,14.27,12.68
+street,Villa / row house vs Alley house,Quận Gò Vấp | thống nhất,5.0,64.0,133.33,127.58,5.75,4.51
+street,Villa / row house vs Alley house,Thành phố Thủ Đức | nguyễn duy trinh,11.0,40.0,90.62,89.8,0.83,0.92
+street,Villa / row house vs Alley house,Thành phố Thủ Đức | quốc lộ 13,7.0,29.0,84.0,93.75,-9.75,-10.4
+street,Street-front house vs Villa / row house,Huyện Hóc Môn | xuân thới sơn 12,8.0,11.0,91.5,78.0,13.5,17.31
+street,Street-front house vs Villa / row house,Huyện Nhà Bè | huỳnh tấn phát,29.0,23.0,103.28,67.19,36.09,53.72
+street,Street-front house vs Villa / row house,Huyện Nhà Bè | lê văn lương,11.0,9.0,74.79,57.25,17.54,30.63
+street,Street-front house vs Villa / row house,Huyện Nhà Bè | đào tông nguyên,8.0,5.0,103.64,76.72,26.91,35.07
+street,Street-front house vs Villa / row house,Quận 12 | hà huy giáp,17.0,5.0,71.88,78.95,-7.07,-8.96
+street,Street-front house vs Villa / row house,Quận 12 | lê thị riêng,6.0,5.0,68.9,100.0,-31.1,-31.1
+street,Street-front house vs Villa / row house,Quận 12 | thạnh xuân 25,7.0,5.0,101.56,95.44,6.12,6.41
+street,Street-front house vs Villa / row house,Quận 7 | huỳnh tấn phát,27.0,7.0,123.44,93.33,30.1,32.25
+street,Street-front house vs Villa / row house,Quận 8 | âu dương lân,5.0,5.0,194.03,135.83,58.2,42.85
+street,Street-front house vs Villa / row house,Quận Bình Tân | hương lộ 2,12.0,6.0,79.87,95.37,-15.5,-16.25
+street,Street-front house vs Villa / row house,Quận Gò Vấp | lê văn thọ,5.0,6.0,151.72,95.57,56.15,58.75
+street,Street-front house vs Villa / row house,Quận Gò Vấp | lê đức thọ,9.0,5.0,118.75,101.3,17.45,17.23
+street,Street-front house vs Villa / row house,Quận Gò Vấp | phan huy ích,8.0,10.0,159.49,115.81,43.67,37.71
+street,Street-front house vs Villa / row house,Quận Gò Vấp | phan văn trị,6.0,9.0,214.77,220.0,-5.23,-2.38
+street,Street-front house vs Villa / row house,Quận Gò Vấp | phạm văn chiêu,11.0,6.0,128.14,99.79,28.35,28.41
+street,Street-front house vs Villa / row house,Quận Gò Vấp | quang trung,10.0,12.0,167.65,126.77,40.88,32.25
+street,Street-front house vs Villa / row house,Quận Gò Vấp | thống nhất,7.0,5.0,127.45,133.33,-5.88,-4.41
+street,Street-front house vs Villa / row house,Thành phố Thuận An | 22 tháng 12,6.0,8.0,83.8,86.19,-2.39,-2.77
+street,Street-front house vs Villa / row house,Thành phố Thủ Đức | nguyễn duy trinh,11.0,11.0,90.0,90.62,-0.62,-0.69
+street,Street-front house vs Villa / row house,Thành phố Thủ Đức | quốc lộ 13,19.0,7.0,142.31,84.0,58.31,69.41
+district,Street-front house vs Alley house,Huyện Bình Chánh,84.0,210.0,84.85,36.4,48.45,133.1
+district,Street-front house vs Alley house,Huyện Củ Chi,83.0,88.0,13.24,8.44,4.79,56.78
+district,Street-front house vs Alley house,Huyện Hóc Môn,169.0,313.0,59.52,41.67,17.86,42.86
+district,Street-front house vs Alley house,Huyện Long Đất,7.0,5.0,13.51,18.78,-5.26,-28.03
+district,Street-front house vs Alley house,Huyện Nhà Bè,77.0,320.0,102.27,65.32,36.95,56.56
+district,Street-front house vs Alley house,Quận 1,94.0,125.0,425.22,200.0,225.22,112.61
+district,Street-front house vs Alley house,Quận 10,79.0,261.0,280.7,180.0,100.7,55.95
+district,Street-front house vs Alley house,Quận 11,57.0,195.0,215.38,146.04,69.34,47.48
+district,Street-front house vs Alley house,Quận 12,247.0,861.0,86.38,69.07,17.31,25.06
+district,Street-front house vs Alley house,Quận 3,61.0,231.0,326.67,204.08,122.59,60.07
+district,Street-front house vs Alley house,Quận 4,49.0,134.0,235.0,135.33,99.67,73.65
+district,Street-front house vs Alley house,Quận 5,42.0,67.0,317.99,177.78,140.21,78.87
+district,Street-front house vs Alley house,Quận 6,172.0,302.0,154.78,117.91,36.87,31.27
+district,Street-front house vs Alley house,Quận 7,212.0,400.0,165.5,103.33,62.16,60.16
+district,Street-front house vs Alley house,Quận 8,239.0,644.0,165.0,111.6,53.4,47.85
+district,Street-front house vs Alley house,Quận Bình Thạnh,120.0,640.0,185.45,142.5,42.95,30.14
+district,Street-front house vs Alley house,Quận Bình Tân,394.0,1147.0,107.8,91.69,16.12,17.58
+district,Street-front house vs Alley house,Quận Gò Vấp,168.0,1165.0,142.56,118.7,23.86,20.1
+district,Street-front house vs Alley house,Quận Phú Nhuận,100.0,295.0,234.89,166.67,68.22,40.93
+district,Street-front house vs Alley house,Quận Tân Bình,209.0,552.0,185.39,128.85,56.53,43.88
+district,Street-front house vs Alley house,Quận Tân Phú,281.0,700.0,141.67,105.39,36.28,34.43
+district,Street-front house vs Alley house,Thành phố Bà Rịa,8.0,7.0,24.26,28.1,-3.84,-13.66
+district,Street-front house vs Alley house,Thành phố Bến Cát,82.0,28.0,20.0,15.08,4.92,32.61
+district,Street-front house vs Alley house,Thành phố Dĩ An,149.0,150.0,55.2,47.07,8.13,17.26
+district,Street-front house vs Alley house,Thành phố Phú Mỹ,9.0,5.0,27.27,11.85,15.41,130.05
+district,Street-front house vs Alley house,Thành phố Thuận An,156.0,77.0,44.97,36.0,8.97,24.91
+district,Street-front house vs Alley house,Thành phố Thủ Dầu Một,215.0,87.0,34.92,32.31,2.61,8.07
+district,Street-front house vs Alley house,Thành phố Thủ Đức,384.0,678.0,103.88,80.75,23.13,28.64
+district,Street-front house vs Alley house,Thành phố Tân Uyên,56.0,30.0,26.63,20.8,5.84,28.06
+district,Street-front house vs Alley house,Thành phố Vũng Tàu,47.0,43.0,125.15,96.64,28.51,29.5
+district,Villa / row house vs Alley house,Huyện Bình Chánh,45.0,210.0,97.5,36.4,61.1,167.84
+district,Villa / row house vs Alley house,Huyện Củ Chi,9.0,88.0,9.73,8.44,1.29,15.25
+district,Villa / row house vs Alley house,Huyện Hóc Môn,47.0,313.0,61.88,41.67,20.21,48.5
+district,Villa / row house vs Alley house,Huyện Long Đất,6.0,5.0,16.68,18.78,-2.1,-11.19
+district,Villa / row house vs Alley house,Huyện Nhà Bè,52.0,320.0,73.96,65.32,8.64,13.22
+district,Villa / row house vs Alley house,Quận 1,5.0,125.0,258.93,200.0,58.93,29.46
+district,Villa / row house vs Alley house,Quận 10,12.0,261.0,220.12,180.0,40.12,22.29
+district,Villa / row house vs Alley house,Quận 12,86.0,861.0,89.18,69.07,20.11,29.11
+district,Villa / row house vs Alley house,Quận 3,5.0,231.0,331.9,204.08,127.81,62.63
+district,Villa / row house vs Alley house,Quận 4,5.0,134.0,107.46,135.33,-27.87,-20.59
+district,Villa / row house vs Alley house,Quận 6,12.0,302.0,131.16,117.91,13.25,11.23
+district,Villa / row house vs Alley house,Quận 7,47.0,400.0,164.77,103.33,61.44,59.46
+district,Villa / row house vs Alley house,Quận 8,21.0,644.0,134.0,111.6,22.4,20.07
+district,Villa / row house vs Alley house,Quận Bình Thạnh,39.0,640.0,150.0,142.5,7.5,5.26
+district,Villa / row house vs Alley house,Quận Bình Tân,53.0,1147.0,115.0,91.69,23.31,25.43
+district,Villa / row house vs Alley house,Quận Gò Vấp,88.0,1165.0,125.95,118.7,7.26,6.11
+district,Villa / row house vs Alley house,Quận Phú Nhuận,11.0,295.0,241.94,166.67,75.27,45.16
+district,Villa / row house vs Alley house,Quận Tân Bình,24.0,552.0,186.37,128.85,57.52,44.64
+district,Villa / row house vs Alley house,Quận Tân Phú,33.0,700.0,119.7,105.39,14.31,13.58
+district,Villa / row house vs Alley house,Thành phố Bến Cát,15.0,28.0,22.22,15.08,7.13,47.31
+district,Villa / row house vs Alley house,Thành phố Dĩ An,32.0,150.0,78.75,47.07,31.68,67.29
+district,Villa / row house vs Alley house,Thành phố Thuận An,51.0,77.0,65.0,36.0,29.0,80.56
+district,Villa / row house vs Alley house,Thành phố Thủ Dầu Một,23.0,87.0,40.3,32.31,7.99,24.73
+district,Villa / row house vs Alley house,Thành phố Thủ Đức,165.0,678.0,111.76,80.75,31.01,38.4
+district,Villa / row house vs Alley house,Thành phố Tân Uyên,16.0,30.0,25.8,20.8,5.01,24.08
+district,Villa / row house vs Alley house,Thành phố Vũng Tàu,6.0,43.0,96.2,96.64,-0.44,-0.46
+district,Street-front house vs Villa / row house,Huyện Bình Chánh,84.0,45.0,84.85,97.5,-12.65,-12.97
+district,Street-front house vs Villa / row house,Huyện Củ Chi,83.0,9.0,13.24,9.73,3.51,36.03
+district,Street-front house vs Villa / row house,Huyện Hóc Môn,169.0,47.0,59.52,61.88,-2.35,-3.8
+district,Street-front house vs Villa / row house,Huyện Long Đất,7.0,6.0,13.51,16.68,-3.16,-18.97
+district,Street-front house vs Villa / row house,Huyện Nhà Bè,77.0,52.0,102.27,73.96,28.31,38.28
+district,Street-front house vs Villa / row house,Quận 1,94.0,5.0,425.22,258.93,166.29,64.22
+district,Street-front house vs Villa / row house,Quận 10,79.0,12.0,280.7,220.12,60.59,27.52
+district,Street-front house vs Villa / row house,Quận 12,247.0,86.0,86.38,89.18,-2.8,-3.14
+district,Street-front house vs Villa / row house,Quận 3,61.0,5.0,326.67,331.9,-5.23,-1.58
+district,Street-front house vs Villa / row house,Quận 4,49.0,5.0,235.0,107.46,127.54,118.69
+district,Street-front house vs Villa / row house,Quận 6,172.0,12.0,154.78,131.16,23.62,18.01
+district,Street-front house vs Villa / row house,Quận 7,212.0,47.0,165.5,164.77,0.72,0.44
+district,Street-front house vs Villa / row house,Quận 8,239.0,21.0,165.0,134.0,31.0,23.13
+district,Street-front house vs Villa / row house,Quận Bình Thạnh,120.0,39.0,185.45,150.0,35.45,23.63
+district,Street-front house vs Villa / row house,Quận Bình Tân,394.0,53.0,107.8,115.0,-7.2,-6.26
+district,Street-front house vs Villa / row house,Quận Gò Vấp,168.0,88.0,142.56,125.95,16.6,13.18
+district,Street-front house vs Villa / row house,Quận Phú Nhuận,100.0,11.0,234.89,241.94,-7.05,-2.91
+district,Street-front house vs Villa / row house,Quận Tân Bình,209.0,24.0,185.39,186.37,-0.99,-0.53
+district,Street-front house vs Villa / row house,Quận Tân Phú,281.0,33.0,141.67,119.7,21.97,18.35
+district,Street-front house vs Villa / row house,Thành phố Bến Cát,82.0,15.0,20.0,22.22,-2.22,-9.98
+district,Street-front house vs Villa / row house,Thành phố Dĩ An,149.0,32.0,55.2,78.75,-23.55,-29.9
+district,Street-front house vs Villa / row house,Thành phố Thuận An,156.0,51.0,44.97,65.0,-20.03,-30.82
+district,Street-front house vs Villa / row house,Thành phố Thủ Dầu Một,215.0,23.0,34.92,40.3,-5.38,-13.35
+district,Street-front house vs Villa / row house,Thành phố Thủ Đức,384.0,165.0,103.88,111.76,-7.88,-7.05
+district,Street-front house vs Villa / row house,Thành phố Tân Uyên,56.0,16.0,26.63,25.8,0.83,3.21
+district,Street-front house vs Villa / row house,Thành phố Vũng Tàu,47.0,6.0,125.15,96.2,28.95,30.1

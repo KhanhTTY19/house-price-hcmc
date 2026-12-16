@@ -1,0 +1,56 @@
+subject,group,listings,median_price_bn,MdAPE,MAPE,median_signed_error,predicted_too_high_pct
+all,all listings,15444,5.8,12.605,19.399,-0.058,49.851
+price quartile,1 (lowest),3889,2.6,15.695,28.899,7.94,64.798
+price quartile,2,3836,4.8,10.47,14.374,2.238,56.413
+price quartile,3,3864,6.99,9.464,13.245,-1.359,45.756
+price quartile,4 (highest),3855,12.9,16.718,20.984,-9.807,32.348
+house type,alley house,10329,5.0,11.452,17.289,0.139,50.46
+house type,street-front house,4174,8.8,16.014,24.251,-0.863,48.515
+house type,villa / row house,941,8.0,13.29,21.037,-0.288,49.097
+source,alonhadat,720,11.85,14.798,21.707,-1.033,47.778
+source,nhatot,14724,5.7,12.485,19.286,-0.014,49.952
+reference houses on the street,0,1882,5.794,15.843,27.314,-0.75,48.725
+reference houses on the street,1,1088,6.385,14.251,21.649,-0.302,49.54
+reference houses on the street,2 or more,12012,5.85,11.99,17.683,0.005,50.017
+reference houses on the street,street not known,462,3.4,14.374,26.479,0.383,50.866
+price marked not valid by the site,marked,152,3.45,23.724,49.583,19.997,80.263
+price marked not valid by the site,not marked,15292,5.85,12.553,19.099,-0.17,49.549
+scope_review,marked,488,13.5,20.328,28.995,0.116,50.205
+scope_review,not marked,14956,5.7,12.474,19.086,-0.061,49.84
+district,Huyện Bàu Bàng,10,1.965,63.311,105.033,63.311,70.0
+district,Huyện Bình Chánh,346,2.7,18.073,30.866,0.167,50.578
+district,Huyện Bắc Tân Uyên,2,1.966,45.506,45.506,45.506,100.0
+district,Huyện Châu Đức,5,1.68,125.285,104.123,125.285,100.0
+district,Huyện Cần Giờ,11,3.4,39.832,56.694,7.271,54.545
+district,Huyện Củ Chi,189,1.1,21.155,42.152,1.017,52.91
+district,Huyện Dầu Tiếng,7,2.2,53.725,59.881,15.89,57.143
+district,Huyện Hóc Môn,541,3.98,16.439,28.906,-0.17,49.538
+district,Huyện Long Đất,18,2.72,27.332,39.723,6.806,50.0
+district,Huyện Nhà Bè,472,3.95,14.025,19.941,-0.167,49.788
+district,Huyện Phú Giáo,2,0.52,1131.294,1131.294,1131.294,100.0
+district,Huyện Xuyên Mộc,10,5.2,64.157,82.61,3.435,50.0
+district,Quận 1,235,11.5,18.836,28.458,-4.759,41.702
+district,Quận 10,373,7.8,13.955,19.168,-0.151,49.598
+district,Quận 11,269,6.85,12.138,16.928,-1.753,46.84
+district,Quận 12,1225,4.89,11.445,17.096,-0.297,49.061
+district,Quận 3,306,8.2,13.632,19.329,-0.362,49.02
+district,Quận 4,194,5.3,14.425,19.113,-0.103,50.0
+district,Quận 5,118,8.7,18.221,28.528,-1.378,48.305
+district,Quận 6,507,6.5,13.037,17.33,0.195,50.493
+district,Quận 7,688,6.95,12.977,20.881,-0.151,49.709
+district,Quận 8,996,5.98,8.391,14.104,0.114,50.703
+district,Quận Bình Thạnh,853,6.78,11.62,16.211,-0.802,47.714
+district,Quận Bình Tân,1666,5.6,10.71,15.457,0.203,50.66
+district,Quận Gò Vấp,1476,5.874,10.503,14.266,-0.283,48.848
+district,Quận Phú Nhuận,432,8.1,11.111,17.588,-0.273,48.843
+district,Quận Tân Bình,817,7.8,13.414,17.544,0.592,50.918
+district,Quận Tân Phú,1078,6.7,12.707,16.438,-0.114,49.629
+district,Thành phố Bà Rịa,18,3.725,33.951,45.793,0.358,50.0
+district,Thành phố Bến Cát,126,2.135,13.435,26.53,1.364,52.381
+district,Thành phố Dĩ An,341,4.5,14.091,25.245,0.353,51.32
+district,Thành phố Phú Mỹ,19,2.8,28.274,34.864,8.772,63.158
+district,Thành phố Thuận An,288,3.8,13.364,21.126,-0.007,50.0
+district,Thành phố Thủ Dầu Một,338,3.38,15.449,26.474,0.049,50.296
+district,Thành phố Thủ Đức,1263,6.5,13.62,20.474,0.211,50.594
+district,Thành phố Tân Uyên,106,1.79,14.553,25.679,4.482,58.491
+district,Thành phố Vũng Tàu,99,9.5,16.942,25.601,4.269,53.535

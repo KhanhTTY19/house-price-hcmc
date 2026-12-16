@@ -1,0 +1,18 @@
+{
+ "model": "lightgbm",
+ "features": 36,
+ "search": "random_search",
+ "setting": "033",
+ "parameters": {
+  "objective": "regression_l1",
+  "num_leaves": 255,
+  "learning_rate": 0.02,
+  "min_child_samples": 10,
+  "colsample_bytree": 0.7,
+  "subsample": 0.85,
+  "subsample_freq": 1,
+  "reg_lambda": 1,
+  "cat_smooth": 5
+ },
+ "trees": 3000
+}

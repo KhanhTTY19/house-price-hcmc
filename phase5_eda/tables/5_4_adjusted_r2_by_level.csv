@@ -1,0 +1,4 @@
+address_levels,areas,cumulative_adjusted_r2,increase
+district,37,0.615,0.615
+district + ward,154,0.651,0.036
+district + ward + street,3238,0.737,0.086

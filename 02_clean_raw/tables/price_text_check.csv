@@ -1,0 +1,7 @@
+price_text_check,nhatot,alonhadat,listings,pct,text_price_approximate
+ambiguous,1479,109,1588,8.2,513
+differs 5-50%,969,30,999,5.2,566
+differs >50%,84,2,86,0.4,9
+match (<=5%),11484,666,12150,63.0,548
+no_amount,3564,60,3624,18.8,0
+no_total,805,21,826,4.3,0

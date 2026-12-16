@@ -1,0 +1,11 @@
+topic,result,nhatot,alonhadat
+street key,numbered street without a unique old ward,68,3
+street key,street key made,17795,882
+street key,no street name,522,3
+street name,numbered street,1583,49
+alley,alley number moved out of the street name,537,0
+alley,alley written in the street field,581,0
+house number,"house_number field, without '0'",2146,29
+house number,number found inside the street field,43,0
+accent correction,accepted,44,0
+accent correction,"not accepted, name kept as typed",19,0
